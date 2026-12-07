@@ -3,6 +3,8 @@ import { EditorView } from '@codemirror/view';
 import { CodePane } from './CodePane';
 import { LineCounter } from './LineCounter';
 import { countTokens } from '../../lib/metrics';
+import { useDuckDB } from '../../hooks/useDuckDB';
+import { useRowCounts } from '../../hooks/useRowCounts';
 
 /** 変換ステージデータ */
 export interface TransformStageData {
@@ -125,6 +127,11 @@ export function DualEditor({
   const leftTokens = countTokens(leftCode, getLang(leftTab));
   const rightTokens = countTokens(rightCode, getLang(rightTab));
 
+  // Wvlet はデータフロー順に書かれるため、行末に累積行数を表示する
+  const duckdb = useDuckDB();
+  const leftRowCounts = useRowCounts(leftCode, duckdb, getLang(leftTab) === 'wvlet');
+  const rightRowCounts = useRowCounts(rightCode, duckdb, getLang(rightTab) === 'wvlet');
+
   const tabLabel = (tab: PaneTab): string => {
     if (tab === 'sql') return 'SQL';
     if (tab === 'refactored') return 'Refactored';
@@ -217,6 +224,7 @@ export function DualEditor({
               onChange={leftTab === 'sql' ? onSqlChange : undefined}
               scrollRef={leftScrollRef}
               onScroll={handleLeftScroll}
+              rowCounts={leftRowCounts}
             />
           </div>
         </div>
@@ -234,6 +242,7 @@ export function DualEditor({
               readOnly
               scrollRef={rightScrollRef}
               onScroll={handleRightScroll}
+              rowCounts={rightRowCounts}
             />
           </div>
         </div>
