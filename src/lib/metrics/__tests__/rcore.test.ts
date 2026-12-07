@@ -20,7 +20,7 @@ describe('R_core (calculateAllMetrics)', () => {
 
   it('R_core は重み付き総合スコアである', () => {
     const metrics = calculateAllMetrics('SELECT id FROM users WHERE age > 20', { language: 'sql' });
-    const expected = 0.34 * metrics.DRY + 0.26 * metrics.SN + 0.22 * metrics.SSOA + 0.10 * metrics.JI + 0.08 * metrics.PR;
+    const expected = 0.18 * metrics.DRY + 0.22 * metrics.SN + 0.25 * metrics.SSOA + 0.22 * metrics.JI + 0.13 * metrics.PR;
     expect(metrics.R_core).toBeCloseTo(expected, 5);
   });
 });
