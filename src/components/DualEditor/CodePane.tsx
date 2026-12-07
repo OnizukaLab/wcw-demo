@@ -5,6 +5,7 @@ import { oneDark } from '@codemirror/theme-one-dark';
 import { sqlExtensions } from './extensions/sqlHighlight';
 import { wvletExtensions } from './extensions/wvletHighlight';
 import { readonlyExtension } from './extensions/readonlyView';
+import { rowCountExtension, setRowCounts } from './extensions/rowCountAnnotations';
 
 interface Props {
   code: string;
@@ -13,6 +14,8 @@ interface Props {
   onChange?: (code: string) => void;
   onScroll?: (scrollInfo: { top: number; height: number }) => void;
   scrollRef?: React.MutableRefObject<EditorView | null>;
+  /** 行番号 → データフロー上の累積行数（Wvletペインのみ有効） */
+  rowCounts?: Map<number, number> | null;
 }
 
 export function CodePane({
@@ -22,6 +25,7 @@ export function CodePane({
   onChange,
   onScroll,
   scrollRef,
+  rowCounts,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const viewRef = useRef<EditorView | null>(null);
@@ -36,6 +40,7 @@ export function CodePane({
       highlightActiveLine(),
       oneDark,
       ...langExt,
+      ...rowCountExtension(),
       ...(readOnly ? [readonlyExtension] : []),
       ...(onChange ? [EditorView.updateListener.of(update => {
         if (update.docChanged) {
@@ -79,6 +84,11 @@ export function CodePane({
       }
     }
   }, [code]);
+
+  // 行ごとの件数表示の更新
+  useEffect(() => {
+    viewRef.current?.dispatch({ effects: setRowCounts.of(rowCounts ?? null) });
+  }, [rowCounts, language, readOnly]);
 
   return (
     <div ref={containerRef} className="code-pane" />

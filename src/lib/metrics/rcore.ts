@@ -1,11 +1,12 @@
 import type { CoreMetrics } from '../../types/metrics';
 
+// Python実装 (core_metrics.py) と同じ重み
 const DEFAULT_WEIGHTS = {
-  DRY: 0.34,
-  SN: 0.26,
-  SSOA: 0.22,
-  JI: 0.10,
-  PR: 0.08,
+  DRY: 0.18,
+  SN: 0.22,
+  SSOA: 0.25,
+  JI: 0.22,
+  PR: 0.13,
 };
 
 /**

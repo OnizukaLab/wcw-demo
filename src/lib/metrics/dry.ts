@@ -16,8 +16,11 @@
  *   - 呼び出し: `from model_name(?, ?)` は短い → n-gram 数が少なく影響小
  */
 
-/** n-gram のウィンドウサイズ（最小クローン断片長） */
-const NGRAM_WINDOW = 5;
+/**
+ * n-gram のウィンドウサイズ（最小クローン断片長）
+ * Python実装 (core_metrics.py) と同じ 3 に設定。
+ */
+const NGRAM_WINDOW = 3;
 
 /**
  * コメント除去後のトークン数を返す。
@@ -33,23 +36,24 @@ export function calculateDRY(code: string, language: 'sql' | 'wvlet'): number {
   const normalized = tokens.map(normalizeLiteral);
 
   const W = NGRAM_WINDOW;
-  const total = normalized.length - W + 1;
-  if (total <= 0) return 1.0;
+  const totalNgrams = normalized.length - W + 1;
+  if (totalNgrams <= 0) return 1.0;
 
   // n-gram 頻度マップ
   const freq = new Map<string, number>();
-  for (let i = 0; i < total; i++) {
+  for (let i = 0; i < totalNgrams; i++) {
     const key = normalized.slice(i, i + W).join('\0');
     freq.set(key, (freq.get(key) ?? 0) + 1);
   }
 
-  // 初出を除いた重複 n-gram 数
+  // Python 式: repeated_tokens = W × Σ(freq-1), 分母 = 生トークン数
+  // DRY = max(0, 1 - repeated_tokens / total_tokens)
   let dup = 0;
   for (const c of freq.values()) {
     dup += Math.max(0, c - 1);
   }
 
-  return Math.max(0, Math.min(1, 1 - dup / total));
+  return Math.max(0, Math.min(1, 1 - (W * dup) / normalized.length));
 }
 
 // ────────────────────────────────────────────
