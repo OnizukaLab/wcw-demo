@@ -51336,10 +51336,10 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1.prototype.equals__O__Z
   if ((this === x$0)) {
     return true;
   } else if ((x$0 instanceof $c_Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1)) {
-    var x39 = $as_Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1(x$0);
-    if ((this.Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_asof === $n(x39).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_asof)) {
+    var x40 = $as_Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1(x$0);
+    if ((this.Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_asof === $n(x40).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_asof)) {
       var x = this.Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_joinType;
-      var x$2 = $n(x39).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_joinType;
+      var x$2 = $n(x40).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_joinType;
       if ((x === null)) {
         var $x_3 = (x$2 === null);
       } else {
@@ -51351,20 +51351,20 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1.prototype.equals__O__Z
     }
     if ($x_3) {
       var x$3 = this.Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_right;
-      var x$4 = $n(x39).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_right;
+      var x$4 = $n(x40).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_right;
       var $x_2 = ((x$3 === null) ? (x$4 === null) : $n(x$3).equals__O__Z(x$4));
     } else {
       var $x_2 = false;
     }
     if ($x_2) {
       var x$5 = this.Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_cond;
-      var x$6 = $n(x39).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_cond;
+      var x$6 = $n(x40).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_cond;
       var $x_1 = ((x$5 === null) ? (x$6 === null) : $n(x$5).equals__O__Z(x$6));
     } else {
       var $x_1 = false;
     }
     if ($x_1) {
-      $n(x39);
+      $n(x40);
       return true;
     } else {
       return false;
@@ -78785,10 +78785,10 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1.prototype.applyOrElse__sc
   if ((x !== null)) {
     if (($n(x).lengthCompare__I__I(2) === 0)) {
       var this$4 = $n(x);
-      var x140 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(this$4, 0));
+      var x141 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(this$4, 0));
       var this$6 = $n(x);
-      var x141 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(this$6, 1));
-      return $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([$f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($n(this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_$outer).wvlet$lang$compiler$codegen$WvletGenerator$$mapKeyDoc__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x140, this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_sc$20)), ":"), $n(this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_$outer).wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x141, this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_sc$20)])));
+      var x142 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(this$6, 1));
+      return $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([$f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($n(this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_$outer).wvlet$lang$compiler$codegen$WvletGenerator$$mapKeyDoc__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x141, this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_sc$20)), ":"), $n(this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_$outer).wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x142, this.Lwvlet_lang_compiler_codegen_WvletGenerator$$anon$1__f_sc$20)])));
     }
   }
   return $n(default$1).apply__O__O(x);
@@ -118616,15 +118616,15 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__update__Lwvlet_lang_mod
 function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, r, sc) {
   var r$tailLocal2 = r;
   while (true) {
-    var x83 = r$tailLocal2;
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Query)) {
-      var x121 = $as_Lwvlet_lang_model_plan_Query(x83);
-      var this$1 = $n(x121);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x121, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, this$1.Lwvlet_lang_model_plan_Query__f_body, sc));
+    var x84 = r$tailLocal2;
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Query)) {
+      var x122 = $as_Lwvlet_lang_model_plan_Query(x84);
+      var this$1 = $n(x122);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x122, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, this$1.Lwvlet_lang_model_plan_Query__f_body, sc));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_WithQuery)) {
-      var x120 = $as_Lwvlet_lang_model_plan_WithQuery(x83);
-      var this$6 = $n($n(x120).Lwvlet_lang_model_plan_WithQuery__f_queryDefs);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_WithQuery)) {
+      var x121 = $as_Lwvlet_lang_model_plan_WithQuery(x84);
+      var this$6 = $n($n(x121).Lwvlet_lang_model_plan_WithQuery__f_queryDefs);
       var f = ((sc) => ((d) => {
         var d$1 = $as_Lwvlet_lang_model_plan_AliasedRelation(d);
         var alias = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableAliasOf__Lwvlet_lang_model_plan_AliasedRelation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, d$1, sc);
@@ -118659,58 +118659,58 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
         var defs = h;
       }
       var this$7 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x120, $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this$7.concat__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(defs, $m_Lwvlet_lang_compiler_codegen_CodeFormatter$NewLine$())), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$LineBreak$())), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x120).Lwvlet_lang_model_plan_WithQuery__f_queryBody, sc)));
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x121, $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this$7.concat__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(defs, $m_Lwvlet_lang_compiler_codegen_CodeFormatter$NewLine$())), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$LineBreak$())), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x121).Lwvlet_lang_model_plan_WithQuery__f_queryBody, sc)));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Sort)) {
-      var x119 = $as_Lwvlet_lang_model_plan_Sort(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x119, "order by", $n($n(x119).Lwvlet_lang_model_plan_Sort__f_orderBy), sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Sort)) {
+      var x120 = $as_Lwvlet_lang_model_plan_Sort(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x120, "order by", $n($n(x120).Lwvlet_lang_model_plan_Sort__f_orderBy), sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_PartitioningHint)) {
-      var x118 = $as_Lwvlet_lang_model_plan_PartitioningHint(x83);
-      r$tailLocal2 = $n(x118).Lwvlet_lang_model_plan_PartitioningHint__f_child;
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_PartitioningHint)) {
+      var x119 = $as_Lwvlet_lang_model_plan_PartitioningHint(x84);
+      r$tailLocal2 = $n(x119).Lwvlet_lang_model_plan_PartitioningHint__f_child;
       continue;
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Project)) {
-      var x117 = $as_Lwvlet_lang_model_plan_Project(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x117, "select", $n(x117).Lwvlet_lang_model_plan_Project__f_selectItems, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Project)) {
+      var x118 = $as_Lwvlet_lang_model_plan_Project(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x118, "select", $n(x118).Lwvlet_lang_model_plan_Project__f_selectItems, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_GroupBy)) {
-      var x116 = $as_Lwvlet_lang_model_plan_GroupBy(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x116, "group by", $n(x116).Lwvlet_lang_model_plan_GroupBy__f_groupingKeys, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_GroupBy)) {
+      var x117 = $as_Lwvlet_lang_model_plan_GroupBy(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x117, "group by", $n(x117).Lwvlet_lang_model_plan_GroupBy__f_groupingKeys, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Agg)) {
-      var x115 = $as_Lwvlet_lang_model_plan_Agg(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x115, "agg", $n(x115).Lwvlet_lang_model_plan_Agg__f_aggExprs, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Agg)) {
+      var x116 = $as_Lwvlet_lang_model_plan_Agg(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x116, "agg", $n(x116).Lwvlet_lang_model_plan_Agg__f_aggExprs, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Filter)) {
-      var x114 = $as_Lwvlet_lang_model_plan_Filter(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x114, "where", $n(x114).Lwvlet_lang_model_plan_Filter__f_filterExpr, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Filter)) {
+      var x115 = $as_Lwvlet_lang_model_plan_Filter(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x115, "where", $n(x115).Lwvlet_lang_model_plan_Filter__f_filterExpr, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Limit)) {
-      var x113 = $as_Lwvlet_lang_model_plan_Limit(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x113, "limit", $n(x113).Lwvlet_lang_model_plan_Limit__f_limit, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Limit)) {
+      var x114 = $as_Lwvlet_lang_model_plan_Limit(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x114, "limit", $n(x114).Lwvlet_lang_model_plan_Limit__f_limit, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Offset)) {
-      var x112 = $as_Lwvlet_lang_model_plan_Offset(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x112, "offset", $n(x112).Lwvlet_lang_model_plan_Offset__f_rows, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Offset)) {
+      var x113 = $as_Lwvlet_lang_model_plan_Offset(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x113, "offset", $n(x113).Lwvlet_lang_model_plan_Offset__f_rows, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Count)) {
-      var x111 = $as_Lwvlet_lang_model_plan_Count(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x111, "count", $m_sci_Nil$(), sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Count)) {
+      var x112 = $as_Lwvlet_lang_model_plan_Count(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x112, "count", $m_sci_Nil$(), sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_ModelScan)) {
-      var x110 = $as_Lwvlet_lang_model_plan_ModelScan(x83);
-      var this$8 = $n($n(x110).Lwvlet_lang_model_plan_ModelScan__f_name);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_ModelScan)) {
+      var x111 = $as_Lwvlet_lang_model_plan_ModelScan(x84);
+      var this$8 = $n($n(x111).Lwvlet_lang_model_plan_ModelScan__f_name);
       var this$9 = $n(this$8.qName__sci_List());
       var s$proxy7 = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$9, "", ".", "");
       var modelName = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy7);
-      if ($n($n(x110).Lwvlet_lang_model_plan_ModelScan__f_modelArgs).isEmpty__Z()) {
+      if ($n($n(x111).Lwvlet_lang_model_plan_ModelScan__f_modelArgs).isEmpty__Z()) {
         var args = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty;
       } else {
         var $x_4 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_3 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_2 = $m_sr_ScalaRunTime$();
-        var this$11 = $n($n(x110).Lwvlet_lang_model_plan_ModelScan__f_modelArgs);
+        var this$11 = $n($n(x111).Lwvlet_lang_model_plan_ModelScan__f_modelArgs);
         var f$1 = ((sc) => ((arg) => {
           var arg$1 = $as_Lwvlet_lang_model_expr_FunctionArg(arg);
           return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(arg$1, sc);
@@ -118741,102 +118741,110 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
         var d$proxy8 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$13, d2$1)), modelName)), args);
         var $x_5 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy8);
       }
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x110, $x_5);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x111, $x_5);
     }
-    if ($is_Lwvlet_lang_model_plan_TableInput(x83)) {
-      var x109 = $as_Lwvlet_lang_model_plan_TableInput(x83);
+    if ($is_Lwvlet_lang_model_plan_TableInput(x84)) {
+      var x110 = $as_Lwvlet_lang_model_plan_TableInput(x84);
       if ($f_Lwvlet_lang_compiler_codegen_SyntaxContext__inFromClause__Z($n(sc))) {
-        var $x_6 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x109, sc);
+        var $x_6 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x110, sc);
       } else {
         var this$17 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("from");
-        var d$proxy9 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x109, sc);
+        var d$proxy9 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x110, sc);
         var d2$2 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Block(d$proxy9);
         var d$proxy10 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$17, d2$2);
         var $x_6 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy10);
       }
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x109, $x_6);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x110, $x_6);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_AddColumnsToRelation)) {
-      var x108 = $as_Lwvlet_lang_model_plan_AddColumnsToRelation(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x108, "add", $n(x108).Lwvlet_lang_model_plan_AddColumnsToRelation__f_newColumns, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_AddColumnsToRelation)) {
+      var x109 = $as_Lwvlet_lang_model_plan_AddColumnsToRelation(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x109, "add", $n(x109).Lwvlet_lang_model_plan_AddColumnsToRelation__f_newColumns, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_PrependColumnsToRelation)) {
-      var x107 = $as_Lwvlet_lang_model_plan_PrependColumnsToRelation(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x107, "prepend", $n(x107).Lwvlet_lang_model_plan_PrependColumnsToRelation__f_newColumns, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_PrependColumnsToRelation)) {
+      var x108 = $as_Lwvlet_lang_model_plan_PrependColumnsToRelation(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x108, "prepend", $n(x108).Lwvlet_lang_model_plan_PrependColumnsToRelation__f_newColumns, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_ShiftColumns)) {
-      var x106 = $as_Lwvlet_lang_model_plan_ShiftColumns(x83);
-      return ($n(x106).Lwvlet_lang_model_plan_ShiftColumns__f_isLeftShift ? $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x106, "shift", $n(x106).Lwvlet_lang_model_plan_ShiftColumns__f_shiftItems, sc) : $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x106, "shift to right", $n(x106).Lwvlet_lang_model_plan_ShiftColumns__f_shiftItems, sc));
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_ShiftColumns)) {
+      var x107 = $as_Lwvlet_lang_model_plan_ShiftColumns(x84);
+      return ($n(x107).Lwvlet_lang_model_plan_ShiftColumns__f_isLeftShift ? $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x107, "shift", $n(x107).Lwvlet_lang_model_plan_ShiftColumns__f_shiftItems, sc) : $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x107, "shift to right", $n(x107).Lwvlet_lang_model_plan_ShiftColumns__f_shiftItems, sc));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_ExcludeColumnsFromRelation)) {
-      var x105 = $as_Lwvlet_lang_model_plan_ExcludeColumnsFromRelation(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x105, "exclude", $n(x105).Lwvlet_lang_model_plan_ExcludeColumnsFromRelation__f_columnNames, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_ExcludeColumnsFromRelation)) {
+      var x106 = $as_Lwvlet_lang_model_plan_ExcludeColumnsFromRelation(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x106, "exclude", $n(x106).Lwvlet_lang_model_plan_ExcludeColumnsFromRelation__f_columnNames, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_RenameColumnsFromRelation)) {
-      var x104 = $as_Lwvlet_lang_model_plan_RenameColumnsFromRelation(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x104, "rename", $n(x104).Lwvlet_lang_model_plan_RenameColumnsFromRelation__f_columnAliases, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_RenameColumnsFromRelation)) {
+      var x105 = $as_Lwvlet_lang_model_plan_RenameColumnsFromRelation(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x105, "rename", $n(x105).Lwvlet_lang_model_plan_RenameColumnsFromRelation__f_columnAliases, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_AliasedRelation)) {
-      var x103 = $as_Lwvlet_lang_model_plan_AliasedRelation(x83);
-      var tableAlias = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableAliasOf__Lwvlet_lang_model_plan_AliasedRelation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x103, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_AliasedRelation)) {
+      var x104 = $as_Lwvlet_lang_model_plan_AliasedRelation(x84);
+      var tableAlias = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableAliasOf__Lwvlet_lang_model_plan_AliasedRelation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x104, sc);
       matchResult9: {
         var $x_7;
-        var x34 = $n(x103).Lwvlet_lang_model_plan_AliasedRelation__f_child;
+        var x34 = $n(x104).Lwvlet_lang_model_plan_AliasedRelation__f_child;
         if ($is_Lwvlet_lang_model_plan_TableInput(x34)) {
-          var x37 = $as_Lwvlet_lang_model_plan_TableInput(x34);
+          var x38 = $as_Lwvlet_lang_model_plan_TableInput(x34);
           if ($f_Lwvlet_lang_compiler_codegen_SyntaxContext__inFromClause__Z($n(sc))) {
-            var d$proxy11 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x37, sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
+            var d$proxy11 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x38, sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
             var $x_7 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy11);
             break matchResult9;
           }
           if ((!$f_Lwvlet_lang_compiler_codegen_SyntaxContext__isNested__Z($n(sc)))) {
-            var d$proxy12 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["from", $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x37, sc)])))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
+            var d$proxy12 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["from", $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x38, sc)])))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
             var $x_7 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy12);
             break matchResult9;
           }
         }
         if ((x34 instanceof $c_Lwvlet_lang_model_plan_Values)) {
-          var x35 = $as_Lwvlet_lang_model_plan_Values(x34);
-          var d$proxy13 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__values__Lwvlet_lang_model_plan_Values__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x35, sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
+          var x36 = $as_Lwvlet_lang_model_plan_Values(x34);
+          var d$proxy13 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__values__Lwvlet_lang_model_plan_Values__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x36, sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
           var $x_7 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy13);
           break matchResult9;
         }
-        var $x_8 = $n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["from", $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().indentedBrace__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x103).Lwvlet_lang_model_plan_AliasedRelation__f_child, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InSubQuery$()))]))));
-        var d$proxy14 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
-        var d$proxy15 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_8, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy14));
-        var $x_7 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy15);
+        if ((x34 instanceof $c_Lwvlet_lang_model_plan_BracedRelation)) {
+          var x35 = $as_Lwvlet_lang_model_plan_BracedRelation(x34);
+          var $x_8 = $n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["from", $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x35, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InSubQuery$())]))));
+          var d$proxy14 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
+          var d$proxy15 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_8, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy14));
+          var $x_7 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy15);
+          break matchResult9;
+        }
+        var $x_9 = $n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["from", $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().indentedBrace__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x104).Lwvlet_lang_model_plan_AliasedRelation__f_child, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InSubQuery$()))]))));
+        var d$proxy16 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), tableAlias);
+        var d$proxy17 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_9, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy16));
+        var $x_7 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy17);
       }
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x103, $x_7);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x104, $x_7);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Join)) {
-      var x102 = $as_Lwvlet_lang_model_plan_Join(x83);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Join)) {
+      var x103 = $as_Lwvlet_lang_model_plan_Join(x84);
       var JoinItem$lzy1 = new $c_sr_LazyRef();
-      var x57 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__collectLeftDeepJoinChain$1__sr_LazyRef__Lwvlet_lang_model_plan_Relation__s_Option($thiz, JoinItem$lzy1, x102);
-      if ((x57 instanceof $c_s_Some)) {
-        var x58 = $as_s_Some(x57);
-        var x59 = $as_T2($n(x58).s_Some__f_value);
-        if ((x59 !== null)) {
-          var base = $as_Lwvlet_lang_model_plan_Relation($n(x59)._1__O());
-          var joinItems = $as_sci_List($n(x59)._2__O());
+      var x58 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__collectLeftDeepJoinChain$1__sr_LazyRef__Lwvlet_lang_model_plan_Relation__s_Option($thiz, JoinItem$lzy1, x103);
+      if ((x58 instanceof $c_s_Some)) {
+        var x59 = $as_s_Some(x58);
+        var x60 = $as_T2($n(x59).s_Some__f_value);
+        if ((x60 !== null)) {
+          var base = $as_Lwvlet_lang_model_plan_Relation($n(x60)._1__O());
+          var joinItems = $as_sci_List($n(x60)._2__O());
           var baseDoc = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, base, sc);
-          var this$27 = $n(joinItems);
+          var this$29 = $n(joinItems);
           var f$2 = ((sc) => ((it) => {
             var it$1 = $as_Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1(it);
             var rightDoc = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(it$1).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_right, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InFromClause$());
             var condDoc = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__joinCond$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_JoinCriteria__s_Option($thiz, sc, $n(it$1).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_cond);
-            var $x_9 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($ps_Lwvlet_lang_compiler_codegen_WvletGenerator__joinKeyword$1__Lwvlet_lang_model_plan_JoinType__Z__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(it$1).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_joinType, $n(it$1).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_asof)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), rightDoc));
-            var this$24 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
-            var d$proxy16 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$24, condDoc);
-            var d$proxy17 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_9, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy16));
-            return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy17);
+            var $x_10 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($ps_Lwvlet_lang_compiler_codegen_WvletGenerator__joinKeyword$1__Lwvlet_lang_model_plan_JoinType__Z__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(it$1).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_joinType, $n(it$1).Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1__f_asof)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), rightDoc));
+            var this$26 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+            var d$proxy18 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$26, condDoc);
+            var d$proxy19 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_10, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy18));
+            return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy19);
           }))(sc);
-          if ((this$27 === $m_sci_Nil$())) {
+          if ((this$29 === $m_sci_Nil$())) {
             var joinLines = $m_sci_Nil$();
           } else {
-            var x0$4 = this$27.head__O();
+            var x0$4 = this$29.head__O();
             var h$2 = new $c_sci_$colon$colon(f$2(x0$4), $m_sci_Nil$());
             var t$2 = h$2;
-            var rest$2 = $as_sci_List(this$27.tail__O());
+            var rest$2 = $as_sci_List(this$29.tail__O());
             while ((rest$2 !== $m_sci_Nil$())) {
               var x0$5 = $n(rest$2).head__O();
               var nx$2 = new $c_sci_$colon$colon(f$2(x0$5), $m_sci_Nil$());
@@ -118856,146 +118864,146 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
             acc = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(acc$1), ln);
             these = $as_sc_LinearSeq($n(these).tail__O());
           }
-          return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x102, $as_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(acc));
+          return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x103, $as_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(acc));
         }
       }
       var x = $m_s_None$();
-      if ((x === x57)) {
-        var left = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x102).Lwvlet_lang_model_plan_Join__f_left, sc);
-        var right = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x102).Lwvlet_lang_model_plan_Join__f_right, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InFromClause$());
-        if ($n(x102).Lwvlet_lang_model_plan_Join__f_asof) {
-          var this$29 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("asof");
+      if ((x === x58)) {
+        var left = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x103).Lwvlet_lang_model_plan_Join__f_left, sc);
+        var right = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x103).Lwvlet_lang_model_plan_Join__f_right, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InFromClause$());
+        if ($n(x103).Lwvlet_lang_model_plan_Join__f_asof) {
+          var this$31 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("asof");
           var d2$3 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws;
-          var value = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$29, d2$3);
+          var value = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$31, d2$3);
           var asof = new $c_s_Some(value);
         } else {
           var asof = $m_s_None$();
         }
         matchResult18: {
           var joinType;
-          var x56 = $n(x102).Lwvlet_lang_model_plan_Join__f_joinType;
+          var x57 = $n(x103).Lwvlet_lang_model_plan_Join__f_joinType;
           var x$3 = $s_Lwvlet_lang_model_plan_JoinType$__InnerJoin__Lwvlet_lang_model_plan_JoinType();
           if ((x$3 === null)) {
-            var $x_10 = (x56 === null);
+            var $x_11 = (x57 === null);
           } else {
-            var this$31 = $n(x$3);
-            var $x_10 = (this$31 === x56);
+            var this$33 = $n(x$3);
+            var $x_11 = (this$33 === x57);
           }
-          if ($x_10) {
-            var this$32 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
-            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$32, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("join"));
+          if ($x_11) {
+            var this$34 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$34, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("join"));
             break matchResult18;
           }
           var x$5 = $s_Lwvlet_lang_model_plan_JoinType$__LeftOuterJoin__Lwvlet_lang_model_plan_JoinType();
           if ((x$5 === null)) {
-            var $x_11 = (x56 === null);
+            var $x_12 = (x57 === null);
           } else {
-            var this$34 = $n(x$5);
-            var $x_11 = (this$34 === x56);
+            var this$36 = $n(x$5);
+            var $x_12 = (this$36 === x57);
           }
-          if ($x_11) {
-            var this$35 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
-            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$35, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("left join"));
+          if ($x_12) {
+            var this$37 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$37, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("left join"));
             break matchResult18;
           }
           var x$7 = $s_Lwvlet_lang_model_plan_JoinType$__RightOuterJoin__Lwvlet_lang_model_plan_JoinType();
           if ((x$7 === null)) {
-            var $x_12 = (x56 === null);
+            var $x_13 = (x57 === null);
           } else {
-            var this$37 = $n(x$7);
-            var $x_12 = (this$37 === x56);
+            var this$39 = $n(x$7);
+            var $x_13 = (this$39 === x57);
           }
-          if ($x_12) {
-            var this$38 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
-            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$38, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("right join"));
+          if ($x_13) {
+            var this$40 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$40, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("right join"));
             break matchResult18;
           }
           var x$9 = $s_Lwvlet_lang_model_plan_JoinType$__FullOuterJoin__Lwvlet_lang_model_plan_JoinType();
           if ((x$9 === null)) {
-            var $x_13 = (x56 === null);
+            var $x_14 = (x57 === null);
           } else {
-            var this$40 = $n(x$9);
-            var $x_13 = (this$40 === x56);
+            var this$42 = $n(x$9);
+            var $x_14 = (this$42 === x57);
           }
-          if ($x_13) {
-            var this$41 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
-            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$41, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("full join"));
+          if ($x_14) {
+            var this$43 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$43, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("full join"));
             break matchResult18;
           }
           var x$11 = $s_Lwvlet_lang_model_plan_JoinType$__CrossJoin__Lwvlet_lang_model_plan_JoinType();
           if ((x$11 === null)) {
-            var $x_14 = (x56 === null);
+            var $x_15 = (x57 === null);
           } else {
-            var this$43 = $n(x$11);
-            var $x_14 = (this$43 === x56);
+            var this$45 = $n(x$11);
+            var $x_15 = (this$45 === x57);
           }
-          if ($x_14) {
-            var this$44 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
-            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$44, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("cross join"));
+          if ($x_15) {
+            var this$46 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+            var joinType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$46, asof)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("cross join"));
             break matchResult18;
           }
           var x$13 = $s_Lwvlet_lang_model_plan_JoinType$__ImplicitJoin__Lwvlet_lang_model_plan_JoinType();
           if ((x$13 === null)) {
-            var $x_15 = (x56 === null);
+            var $x_16 = (x57 === null);
           } else {
-            var this$46 = $n(x$13);
-            var $x_15 = (this$46 === x56);
+            var this$48 = $n(x$13);
+            var $x_16 = (this$48 === x57);
           }
-          if ($x_15) {
+          if ($x_16) {
             var joinType = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(",");
             break matchResult18;
           }
-          throw new $c_s_MatchError(x56);
+          throw new $c_s_MatchError(x57);
         }
-        var cond = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__joinCond$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_JoinCriteria__s_Option($thiz, sc, $n(x102).Lwvlet_lang_model_plan_Join__f_cond);
-        var $x_16 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(left), joinType)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), right));
-        var this$48 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
-        var d$proxy18 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$48, cond);
-        var d$proxy19 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_16, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy18));
-        return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x102, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy19));
+        var cond = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__joinCond$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_JoinCriteria__s_Option($thiz, sc, $n(x103).Lwvlet_lang_model_plan_Join__f_cond);
+        var $x_17 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(left), joinType)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), right));
+        var this$50 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+        var d$proxy20 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$50, cond);
+        var d$proxy21 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_17, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy20));
+        return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x103, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy21));
       }
-      throw new $c_s_MatchError(x57);
+      throw new $c_s_MatchError(x58);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Union)) {
-      var x101 = $as_Lwvlet_lang_model_plan_Union(x83);
-      if ($n(x101).Lwvlet_lang_model_plan_Union__f_isDistinct) {
-        var left$1 = $n(x101).Lwvlet_lang_model_plan_Union__f_left;
-        var right$1 = $n(x101).Lwvlet_lang_model_plan_Union__f_right;
-        var span_$_lo = $n(x101).Lwvlet_lang_model_plan_Union__f_span_$lo;
-        var span_$_hi = $n(x101).Lwvlet_lang_model_plan_Union__f_span_$hi;
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Union)) {
+      var x102 = $as_Lwvlet_lang_model_plan_Union(x84);
+      if ($n(x102).Lwvlet_lang_model_plan_Union__f_isDistinct) {
+        var left$1 = $n(x102).Lwvlet_lang_model_plan_Union__f_left;
+        var right$1 = $n(x102).Lwvlet_lang_model_plan_Union__f_right;
+        var span_$_lo = $n(x102).Lwvlet_lang_model_plan_Union__f_span_$lo;
+        var span_$_hi = $n(x102).Lwvlet_lang_model_plan_Union__f_span_$hi;
         var child = new $c_Lwvlet_lang_model_plan_Concat(left$1, right$1, span_$_lo, span_$_hi);
-        var span$1_$_lo = $n(x101).Lwvlet_lang_model_plan_Union__f_span_$lo;
-        var span$1_$_hi = $n(x101).Lwvlet_lang_model_plan_Union__f_span_$hi;
-        return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x101, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, new $c_Lwvlet_lang_model_plan_Dedup(child, span$1_$_lo, span$1_$_hi), sc));
+        var span$1_$_lo = $n(x102).Lwvlet_lang_model_plan_Union__f_span_$lo;
+        var span$1_$_hi = $n(x102).Lwvlet_lang_model_plan_Union__f_span_$hi;
+        return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x102, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, new $c_Lwvlet_lang_model_plan_Dedup(child, span$1_$_lo, span$1_$_hi), sc));
       }
     }
-    if ($is_Lwvlet_lang_model_plan_SetOperation(x83)) {
-      var x100 = $as_Lwvlet_lang_model_plan_SetOperation(x83);
+    if ($is_Lwvlet_lang_model_plan_SetOperation(x84)) {
+      var x101 = $as_Lwvlet_lang_model_plan_SetOperation(x84);
       matchResult21: {
         var rels;
-        var x64 = $n($n(x100).children__sci_List());
+        var x65 = $n($n(x101).children__sci_List());
         var x$15 = $m_sci_Nil$();
-        if (x$15.equals__O__Z(x64)) {
+        if (x$15.equals__O__Z(x65)) {
           var rels = $m_sci_Nil$();
           break matchResult21;
         }
-        if ((x64 instanceof $c_sci_$colon$colon)) {
-          var x65 = $as_sci_$colon$colon(x64);
-          var x67 = $n(x65).sci_$colon$colon__f_next;
-          var head = $as_Lwvlet_lang_model_plan_Relation($n(x65).sci_$colon$colon__f_head);
+        if ((x65 instanceof $c_sci_$colon$colon)) {
+          var x66 = $as_sci_$colon$colon(x65);
+          var x68 = $n(x66).sci_$colon$colon__f_next;
+          var head = $as_Lwvlet_lang_model_plan_Relation($n(x66).sci_$colon$colon__f_head);
           var hd = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, head, sc);
-          var this$53 = $n(x67);
+          var this$55 = $n(x68);
           var f$3 = ((sc) => ((x$17) => {
             var x$1 = $as_Lwvlet_lang_model_plan_Relation(x$17);
             return ((x$1 instanceof $c_Lwvlet_lang_model_plan_BracedRelation) ? ($as_Lwvlet_lang_model_plan_BracedRelation(x$1), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x$1, sc)) : $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().indentedBrace__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x$1, sc)));
           }))(sc);
-          if ((this$53 === $m_sci_Nil$())) {
+          if ((this$55 === $m_sci_Nil$())) {
             var tl = $m_sci_Nil$();
           } else {
-            var x0$7 = this$53.head__O();
+            var x0$7 = this$55.head__O();
             var h$3 = new $c_sci_$colon$colon(f$3(x0$7), $m_sci_Nil$());
             var t$3 = h$3;
-            var rest$3 = $as_sci_List(this$53.tail__O());
+            var rest$3 = $as_sci_List(this$55.tail__O());
             while ((rest$3 !== $m_sci_Nil$())) {
               var x0$8 = $n(rest$3).head__O();
               var nx$3 = new $c_sci_$colon$colon(f$3(x0$8), $m_sci_Nil$());
@@ -119008,125 +119016,125 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
           var rels = new $c_sci_$colon$colon(hd, tl);
           break matchResult21;
         }
-        throw new $c_s_MatchError(x64);
+        throw new $c_s_MatchError(x65);
       }
-      var op = $n(x100).toWvOp__T();
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x100, $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().verticalAppend__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(rels, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(op)));
+      var op = $n(x101).toWvOp__T();
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x101, $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().verticalAppend__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(rels, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(op)));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Dedup)) {
-      var x99 = $as_Lwvlet_lang_model_plan_Dedup(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x99, "dedup", $m_sci_Nil$(), sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Dedup)) {
+      var x100 = $as_Lwvlet_lang_model_plan_Dedup(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x100, "dedup", $m_sci_Nil$(), sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Distinct)) {
-      var x98 = $as_Lwvlet_lang_model_plan_Distinct(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x98).Lwvlet_lang_model_plan_Distinct__f_child, "select distinct", $n($n(x98).Lwvlet_lang_model_plan_Distinct__f_child).Lwvlet_lang_model_plan_Project__f_selectItems, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Distinct)) {
+      var x99 = $as_Lwvlet_lang_model_plan_Distinct(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x99).Lwvlet_lang_model_plan_Distinct__f_child, "select distinct", $n($n(x99).Lwvlet_lang_model_plan_Distinct__f_child).Lwvlet_lang_model_plan_Project__f_selectItems, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Describe)) {
-      var x97 = $as_Lwvlet_lang_model_plan_Describe(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x97, "describe", $m_sci_Nil$(), sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Describe)) {
+      var x98 = $as_Lwvlet_lang_model_plan_Describe(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x98, "describe", $m_sci_Nil$(), sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_SelectAsAlias)) {
-      var x96 = $as_Lwvlet_lang_model_plan_SelectAsAlias(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x96, "select as", $n(x96).Lwvlet_lang_model_plan_SelectAsAlias__f_target, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_SelectAsAlias)) {
+      var x97 = $as_Lwvlet_lang_model_plan_SelectAsAlias(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x97, "select as", $n(x97).Lwvlet_lang_model_plan_SelectAsAlias__f_target, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_TestRelation)) {
-      var x95 = $as_Lwvlet_lang_model_plan_TestRelation(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x95, "test", $n(x95).Lwvlet_lang_model_plan_TestRelation__f_testExpr, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_TestRelation)) {
+      var x96 = $as_Lwvlet_lang_model_plan_TestRelation(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x96, "test", $n(x96).Lwvlet_lang_model_plan_TestRelation__f_testExpr, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Debug)) {
-      var x94 = $as_Lwvlet_lang_model_plan_Debug(x83);
-      var r$3 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x94).Lwvlet_lang_model_plan_Debug__f_child, sc);
-      var this$55 = $n(x94);
-      var body$1 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $as_Lwvlet_lang_model_plan_Relation($f_Lwvlet_lang_model_plan_LogicalPlan__transformUp__s_PartialFunction__Lwvlet_lang_model_plan_LogicalPlan($n(this$55.Lwvlet_lang_model_plan_Debug__f_debugExpr), new $c_Lwvlet_lang_model_plan_Debug$$anon$12())), $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$());
-      var this$57 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("debug");
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Debug)) {
+      var x95 = $as_Lwvlet_lang_model_plan_Debug(x84);
+      var r$3 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x95).Lwvlet_lang_model_plan_Debug__f_child, sc);
+      var this$57 = $n(x95);
+      var body$1 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $as_Lwvlet_lang_model_plan_Relation($f_Lwvlet_lang_model_plan_LogicalPlan__transformUp__s_PartialFunction__Lwvlet_lang_model_plan_LogicalPlan($n(this$57.Lwvlet_lang_model_plan_Debug__f_debugExpr), new $c_Lwvlet_lang_model_plan_Debug$$anon$12())), $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$());
+      var this$59 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("debug");
       var d2$4 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws;
-      var debugExpr = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x94, $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$57, d2$4)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().indentedBrace__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(body$1)));
+      var debugExpr = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x95, $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$59, d2$4)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().indentedBrace__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(body$1)));
       return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(r$3), debugExpr);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Sample)) {
-      var x93 = $as_Lwvlet_lang_model_plan_Sample(x83);
-      var prev = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x93).Lwvlet_lang_model_plan_Sample__f_child, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Sample)) {
+      var x94 = $as_Lwvlet_lang_model_plan_Sample(x84);
+      var prev = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x94).Lwvlet_lang_model_plan_Sample__f_child, sc);
       matchResult22: {
         var sizeDoc;
-        var x68 = $n(x93).Lwvlet_lang_model_plan_Sample__f_size;
-        if ((x68 instanceof $c_Lwvlet_lang_model_plan_SamplingSize$Rows)) {
-          var x75 = $as_Lwvlet_lang_model_plan_SamplingSize$Rows(x68);
-          var this$59 = $n(x75);
-          var x77_$_lo = this$59.Lwvlet_lang_model_plan_SamplingSize$Rows__f_rows_$lo;
-          var x77_$_hi = this$59.Lwvlet_lang_model_plan_SamplingSize$Rows__f_rows_$hi;
-          var s$proxy8 = $m_RTLong$().toString__I__I__T(x77_$_lo, x77_$_hi);
+        var x69 = $n(x94).Lwvlet_lang_model_plan_Sample__f_size;
+        if ((x69 instanceof $c_Lwvlet_lang_model_plan_SamplingSize$Rows)) {
+          var x76 = $as_Lwvlet_lang_model_plan_SamplingSize$Rows(x69);
+          var this$61 = $n(x76);
+          var x78_$_lo = this$61.Lwvlet_lang_model_plan_SamplingSize$Rows__f_rows_$lo;
+          var x78_$_hi = this$61.Lwvlet_lang_model_plan_SamplingSize$Rows__f_rows_$hi;
+          var s$proxy8 = $m_RTLong$().toString__I__I__T(x78_$_lo, x78_$_hi);
           var sizeDoc = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy8);
           break matchResult22;
         }
-        if ((x68 instanceof $c_Lwvlet_lang_model_plan_SamplingSize$Percentage)) {
-          var x72 = $as_Lwvlet_lang_model_plan_SamplingSize$Percentage(x68);
-          var this$62 = $n(x72);
-          var x74 = this$62.Lwvlet_lang_model_plan_SamplingSize$Percentage__f_percentage;
-          var s$proxy9 = (x74 + "%");
+        if ((x69 instanceof $c_Lwvlet_lang_model_plan_SamplingSize$Percentage)) {
+          var x73 = $as_Lwvlet_lang_model_plan_SamplingSize$Percentage(x69);
+          var this$64 = $n(x73);
+          var x75 = this$64.Lwvlet_lang_model_plan_SamplingSize$Percentage__f_percentage;
+          var s$proxy9 = (x75 + "%");
           var sizeDoc = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy9);
           break matchResult22;
         }
-        if ((x68 instanceof $c_Lwvlet_lang_model_plan_SamplingSize$PercentageExpr)) {
-          var x69 = $as_Lwvlet_lang_model_plan_SamplingSize$PercentageExpr(x68);
-          var this$65 = $n(x69);
-          var x71 = this$65.Lwvlet_lang_model_plan_SamplingSize$PercentageExpr__f_expr;
-          var sizeDoc = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x71, sc);
+        if ((x69 instanceof $c_Lwvlet_lang_model_plan_SamplingSize$PercentageExpr)) {
+          var x70 = $as_Lwvlet_lang_model_plan_SamplingSize$PercentageExpr(x69);
+          var this$67 = $n(x70);
+          var x72 = this$67.Lwvlet_lang_model_plan_SamplingSize$PercentageExpr__f_expr;
+          var sizeDoc = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x72, sc);
           break matchResult22;
         }
-        throw new $c_s_MatchError(x68);
+        throw new $c_s_MatchError(x69);
       }
       matchResult23: {
         var opts;
-        var x78 = $n(x93).Lwvlet_lang_model_plan_Sample__f_method;
-        if ((x78 instanceof $c_s_Some)) {
-          var x79 = $as_s_Some(x78);
-          var m$2 = $as_Lwvlet_lang_model_plan_SamplingMethod($n(x79).s_Some__f_value);
+        var x79 = $n(x94).Lwvlet_lang_model_plan_Sample__f_method;
+        if ((x79 instanceof $c_s_Some)) {
+          var x80 = $as_s_Some(x79);
+          var m$2 = $as_Lwvlet_lang_model_plan_SamplingMethod($n(x80).s_Some__f_value);
           var s$proxy10 = $n(m$2).toString__T();
-          var this$67 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy10);
+          var this$69 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy10);
           var d2$5 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(sizeDoc);
-          var opts = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$67, d2$5);
+          var opts = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$69, d2$5);
           break matchResult23;
         }
         var x$18 = $m_s_None$();
-        if ((x$18 === x78)) {
+        if ((x$18 === x79)) {
           var opts = sizeDoc;
           break matchResult23;
         }
-        throw new $c_s_MatchError(x78);
+        throw new $c_s_MatchError(x79);
       }
-      var $x_17 = $n(prev);
-      var d$proxy20 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["sample", opts])));
-      return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_17, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x93, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy20)));
+      var $x_18 = $n(prev);
+      var d$proxy22 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["sample", opts])));
+      return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_18, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x94, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy22)));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Values)) {
-      var x92 = $as_Lwvlet_lang_model_plan_Values(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__values__Lwvlet_lang_model_plan_Values__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x92, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Values)) {
+      var x93 = $as_Lwvlet_lang_model_plan_Values(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__values__Lwvlet_lang_model_plan_Values__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x93, sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_BracedRelation)) {
-      var x91 = $as_Lwvlet_lang_model_plan_BracedRelation(x83);
-      var x81 = $n(x91).Lwvlet_lang_model_plan_BracedRelation__f_child;
-      if ((x81 instanceof $c_Lwvlet_lang_model_plan_Join)) {
-        $as_Lwvlet_lang_model_plan_Join(x81);
-        r$tailLocal2 = $n(x91).Lwvlet_lang_model_plan_BracedRelation__f_child;
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_BracedRelation)) {
+      var x92 = $as_Lwvlet_lang_model_plan_BracedRelation(x84);
+      var x82 = $n(x92).Lwvlet_lang_model_plan_BracedRelation__f_child;
+      if ((x82 instanceof $c_Lwvlet_lang_model_plan_Join)) {
+        $as_Lwvlet_lang_model_plan_Join(x82);
+        r$tailLocal2 = $n(x92).Lwvlet_lang_model_plan_BracedRelation__f_child;
         continue;
       }
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x91, $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().codeBlock__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x91).Lwvlet_lang_model_plan_BracedRelation__f_child, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InSubQuery$())));
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x92, $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().codeBlock__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x92).Lwvlet_lang_model_plan_BracedRelation__f_child, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InSubQuery$())));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Pivot)) {
-      var x90 = $as_Lwvlet_lang_model_plan_Pivot(x83);
-      var prev$2 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x90).Lwvlet_lang_model_plan_Pivot__f_child, sc);
-      var this$69 = $n($n(x90).Lwvlet_lang_model_plan_Pivot__f_pivotKeys);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Pivot)) {
+      var x91 = $as_Lwvlet_lang_model_plan_Pivot(x84);
+      var prev$2 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x91).Lwvlet_lang_model_plan_Pivot__f_child, sc);
+      var this$71 = $n($n(x91).Lwvlet_lang_model_plan_Pivot__f_pivotKeys);
       var f$4 = ((sc) => ((e$3) => {
         var e = $as_Lwvlet_lang_model_expr_Expression(e$3);
         return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e, sc);
       }))(sc);
-      if ((this$69 === $m_sci_Nil$())) {
+      if ((this$71 === $m_sci_Nil$())) {
         var pivotKeys = $m_sci_Nil$();
       } else {
-        var x0$9 = this$69.head__O();
+        var x0$9 = this$71.head__O();
         var h$4 = new $c_sci_$colon$colon(f$4(x0$9), $m_sci_Nil$());
         var t$4 = h$4;
-        var rest$4 = $as_sci_List(this$69.tail__O());
+        var rest$4 = $as_sci_List(this$71.tail__O());
         while ((rest$4 !== $m_sci_Nil$())) {
           var x0$10 = $n(rest$4).head__O();
           var nx$4 = new $c_sci_$colon$colon(f$4(x0$10), $m_sci_Nil$());
@@ -119136,33 +119144,33 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
         }
         var pivotKeys = h$4;
       }
-      var d$proxy21 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["pivot", "on", $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([pivotKeys])))])));
-      var pivot = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x90, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy21));
+      var d$proxy23 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["pivot", "on", $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([pivotKeys])))])));
+      var pivot = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x91, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy23));
       var t$5 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(prev$2), pivot);
       return t$5;
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Unpivot)) {
-      var x89 = $as_Lwvlet_lang_model_plan_Unpivot(x83);
-      var prev$3 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x89).Lwvlet_lang_model_plan_Unpivot__f_child, sc);
-      var $x_25 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-      var $x_24 = $m_sr_ScalaRunTime$();
-      var $x_23 = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($n(x89).Lwvlet_lang_model_plan_Unpivot__f_unpivotKey).getValueColumnName__Lwvlet_lang_model_expr_Identifier(), sc);
-      var $x_22 = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($n(x89).Lwvlet_lang_model_plan_Unpivot__f_unpivotKey).Lwvlet_lang_model_plan_UnpivotKey__f_unpivotColumnName, sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Unpivot)) {
+      var x90 = $as_Lwvlet_lang_model_plan_Unpivot(x84);
+      var prev$3 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x90).Lwvlet_lang_model_plan_Unpivot__f_child, sc);
+      var $x_26 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
+      var $x_25 = $m_sr_ScalaRunTime$();
+      var $x_24 = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($n(x90).Lwvlet_lang_model_plan_Unpivot__f_unpivotKey).getValueColumnName__Lwvlet_lang_model_expr_Identifier(), sc);
+      var $x_23 = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($n(x90).Lwvlet_lang_model_plan_Unpivot__f_unpivotKey).Lwvlet_lang_model_plan_UnpivotKey__f_unpivotColumnName, sc);
+      var $x_22 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_21 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-      var $x_20 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-      var $x_19 = $m_sr_ScalaRunTime$();
-      var this$71 = $n($n($n(x89).Lwvlet_lang_model_plan_Unpivot__f_unpivotKey).Lwvlet_lang_model_plan_UnpivotKey__f_targetColumns);
+      var $x_20 = $m_sr_ScalaRunTime$();
+      var this$73 = $n($n($n(x90).Lwvlet_lang_model_plan_Unpivot__f_unpivotKey).Lwvlet_lang_model_plan_UnpivotKey__f_targetColumns);
       var f$5 = ((sc) => ((e$4) => {
         var e$1 = $as_Lwvlet_lang_model_expr_Expression(e$4);
         return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e$1, sc);
       }))(sc);
-      if ((this$71 === $m_sci_Nil$())) {
-        var $x_18 = $m_sci_Nil$();
+      if ((this$73 === $m_sci_Nil$())) {
+        var $x_19 = $m_sci_Nil$();
       } else {
-        var x0$11 = this$71.head__O();
+        var x0$11 = this$73.head__O();
         var h$5 = new $c_sci_$colon$colon(f$5(x0$11), $m_sci_Nil$());
         var t$6 = h$5;
-        var rest$5 = $as_sci_List(this$71.tail__O());
+        var rest$5 = $as_sci_List(this$73.tail__O());
         while ((rest$5 !== $m_sci_Nil$())) {
           var x0$12 = $n(rest$5).head__O();
           var nx$5 = new $c_sci_$colon$colon(f$5(x0$12), $m_sci_Nil$());
@@ -119170,37 +119178,37 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
           t$6 = nx$5;
           rest$5 = $as_sci_List($n(rest$5).tail__O());
         }
-        var $x_18 = h$5;
+        var $x_19 = h$5;
       }
-      var d$proxy22 = $x_25.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_24.genericWrapArray__O__sci_ArraySeq(new $ac_O(["unpivot", $x_23, "for", $x_22, "in", $x_21.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_20.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_19.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_18]))))])));
-      var unpivot = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x89, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy22));
+      var d$proxy24 = $x_26.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_25.genericWrapArray__O__sci_ArraySeq(new $ac_O(["unpivot", $x_24, "for", $x_23, "in", $x_22.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_21.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_20.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_19]))))])));
+      var unpivot = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x90, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy24));
       return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(prev$3), unpivot);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Delete)) {
-      var x88 = $as_Lwvlet_lang_model_plan_Delete(x83);
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x88, "delete", $m_sci_Nil$(), sc);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Delete)) {
+      var x89 = $as_Lwvlet_lang_model_plan_Delete(x84);
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unary__Lwvlet_lang_model_plan_UnaryRelation__T__sci_List__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x89, "delete", $m_sci_Nil$(), sc);
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_AppendTo)) {
-      var x87 = $as_Lwvlet_lang_model_plan_AppendTo(x83);
-      var $x_31 = $n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x87).Lwvlet_lang_model_plan_AppendTo__f_child, sc));
-      var this$73 = $n($n(x87).Lwvlet_lang_model_plan_AppendTo__f_columns);
-      if ((!this$73.isEmpty__Z())) {
-        var $x_30 = $n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["append to", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x87).Lwvlet_lang_model_plan_AppendTo__f_target, sc)]))));
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_AppendTo)) {
+      var x88 = $as_Lwvlet_lang_model_plan_AppendTo(x84);
+      var $x_32 = $n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x88).Lwvlet_lang_model_plan_AppendTo__f_child, sc));
+      var this$75 = $n($n(x88).Lwvlet_lang_model_plan_AppendTo__f_columns);
+      if ((!this$75.isEmpty__Z())) {
+        var $x_31 = $n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["append to", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x88).Lwvlet_lang_model_plan_AppendTo__f_target, sc)]))));
+        var $x_30 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_29 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-        var $x_28 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-        var $x_27 = $m_sr_ScalaRunTime$();
-        var this$74 = $n($n(x87).Lwvlet_lang_model_plan_AppendTo__f_columns);
+        var $x_28 = $m_sr_ScalaRunTime$();
+        var this$76 = $n($n(x88).Lwvlet_lang_model_plan_AppendTo__f_columns);
         var f$6 = ((_$1) => {
           var _$1$1 = $as_Lwvlet_lang_model_expr_NameExpr(_$1);
           return $n(_$1$1).fullName__T();
         });
-        if ((this$74 === $m_sci_Nil$())) {
-          var $x_26 = $m_sci_Nil$();
+        if ((this$76 === $m_sci_Nil$())) {
+          var $x_27 = $m_sci_Nil$();
         } else {
-          var x0$13 = this$74.head__O();
+          var x0$13 = this$76.head__O();
           var h$6 = new $c_sci_$colon$colon(f$6(x0$13), $m_sci_Nil$());
           var t$7 = h$6;
-          var rest$6 = $as_sci_List(this$74.tail__O());
+          var rest$6 = $as_sci_List(this$76.tail__O());
           while ((rest$6 !== $m_sci_Nil$())) {
             var x0$14 = $n(rest$6).head__O();
             var nx$6 = new $c_sci_$colon$colon(f$6(x0$14), $m_sci_Nil$());
@@ -119208,35 +119216,35 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
             t$7 = nx$6;
             rest$6 = $as_sci_List($n(rest$6).tail__O());
           }
-          var $x_26 = h$6;
+          var $x_27 = h$6;
         }
-        var d$proxy23 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_30, $x_29.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_28.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_27.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_26])))));
-        var targetExpr = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy23);
+        var d$proxy25 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_31, $x_30.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_29.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_28.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_27])))));
+        var targetExpr = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy25);
       } else {
-        var d$proxy24 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["append to", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x87).Lwvlet_lang_model_plan_AppendTo__f_target, sc)])));
-        var targetExpr = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy24);
+        var d$proxy26 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["append to", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x88).Lwvlet_lang_model_plan_AppendTo__f_target, sc)])));
+        var targetExpr = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy26);
       }
-      return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_31, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x87, targetExpr));
+      return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_32, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x88, targetExpr));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_SaveTo)) {
-      var x86 = $as_Lwvlet_lang_model_plan_SaveTo(x83);
-      var prev$4 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x86).Lwvlet_lang_model_plan_SaveTo__f_child, sc);
-      var path = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x86).Lwvlet_lang_model_plan_SaveTo__f_target, sc);
-      if ($n($n(x86).Lwvlet_lang_model_plan_SaveTo__f_saveOptions).isEmpty__Z()) {
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_SaveTo)) {
+      var x87 = $as_Lwvlet_lang_model_plan_SaveTo(x84);
+      var prev$4 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x87).Lwvlet_lang_model_plan_SaveTo__f_child, sc);
+      var path = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x87).Lwvlet_lang_model_plan_SaveTo__f_target, sc);
+      if ($n($n(x87).Lwvlet_lang_model_plan_SaveTo__f_saveOptions).isEmpty__Z()) {
         var opts$2 = $m_s_None$();
       } else {
-        var this$77 = $n($n(x86).Lwvlet_lang_model_plan_SaveTo__f_saveOptions);
+        var this$79 = $n($n(x87).Lwvlet_lang_model_plan_SaveTo__f_saveOptions);
         var f$7 = ((sc) => ((x$20) => {
           var x$2 = $as_Lwvlet_lang_model_plan_SaveOption(x$20);
           return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$2, sc);
         }))(sc);
-        if ((this$77 === $m_sci_Nil$())) {
+        if ((this$79 === $m_sci_Nil$())) {
           var lst = $m_sci_Nil$();
         } else {
-          var x0$15 = this$77.head__O();
+          var x0$15 = this$79.head__O();
           var h$7 = new $c_sci_$colon$colon(f$7(x0$15), $m_sci_Nil$());
           var t$8 = h$7;
-          var rest$7 = $as_sci_List(this$77.tail__O());
+          var rest$7 = $as_sci_List(this$79.tail__O());
           while ((rest$7 !== $m_sci_Nil$())) {
             var x0$16 = $n(rest$7).head__O();
             var nx$7 = new $c_sci_$colon$colon(f$7(x0$16), $m_sci_Nil$());
@@ -119246,38 +119254,38 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_m
           }
           var lst = h$7;
         }
-        var $x_32 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws), "with"));
-        var this$78 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
+        var $x_33 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws), "with"));
+        var this$80 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$();
         var d2$6 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([lst])));
-        var d$proxy25 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$78, d2$6);
-        var value$1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_32, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy25));
+        var d$proxy27 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$80, d2$6);
+        var value$1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_33, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy27));
         var opts$2 = new $c_s_Some(value$1);
       }
-      var $x_33 = $n(prev$4);
-      var d$proxy26 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["save to", path])))), opts$2);
-      return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_33, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x86, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy26)));
+      var $x_34 = $n(prev$4);
+      var d$proxy28 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["save to", path])))), opts$2);
+      return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$div__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_34, $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x87, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy28)));
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_EmptyRelation)) {
-      $as_Lwvlet_lang_model_plan_EmptyRelation(x83);
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_EmptyRelation)) {
+      $as_Lwvlet_lang_model_plan_EmptyRelation(x84);
       return $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty;
     }
-    if ((x83 instanceof $c_Lwvlet_lang_model_plan_Show)) {
-      var x84 = $as_Lwvlet_lang_model_plan_Show(x83);
-      var $x_37 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-      var $x_36 = $m_sr_ScalaRunTime$();
-      var $x_35 = $n($n(x84).Lwvlet_lang_model_plan_Show__f_showType).toString__T();
-      var this$82 = $n($n(x84).Lwvlet_lang_model_plan_Show__f_inExpr);
-      if ($f_Lwvlet_lang_model_expr_NameExpr__isEmpty__Z(this$82)) {
-        var $x_34 = $m_s_None$();
+    if ((x84 instanceof $c_Lwvlet_lang_model_plan_Show)) {
+      var x85 = $as_Lwvlet_lang_model_plan_Show(x84);
+      var $x_38 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
+      var $x_37 = $m_sr_ScalaRunTime$();
+      var $x_36 = $n($n(x85).Lwvlet_lang_model_plan_Show__f_showType).toString__T();
+      var this$84 = $n($n(x85).Lwvlet_lang_model_plan_Show__f_inExpr);
+      if ($f_Lwvlet_lang_model_expr_NameExpr__isEmpty__Z(this$84)) {
+        var $x_35 = $m_s_None$();
       } else {
-        var value$2 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["in", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$82, sc)])));
-        var $x_34 = new $c_s_Some(value$2);
+        var value$2 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["in", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$84, sc)])));
+        var $x_35 = new $c_s_Some(value$2);
       }
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x84, $x_37.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_36.genericWrapArray__O__sci_ArraySeq(new $ac_O(["show", $x_35, $x_34]))));
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x85, $x_38.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_37.genericWrapArray__O__sci_ArraySeq(new $ac_O(["show", $x_36, $x_35]))));
     }
-    var $x_39 = $n(x83).nodeName__T();
-    var $x_38 = $n(x83).span__J();
-    return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unsupportedNode__T__J__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, ("relation " + $x_39), $x_38.l, $x_38.h);
+    var $x_40 = $n(x84).nodeName__T();
+    var $x_39 = $n(x84).span__J();
+    return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unsupportedNode__T__J__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, ("relation " + $x_40), $x_39.l, $x_39.h);
   }
 }
 function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unsupportedNode__T__J__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, nodeType, span_$_lo, span_$_hi) {
@@ -119286,7 +119294,7 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__unsupportedNode__T__J__
   var this$1 = $n($thiz.logger__Lwvlet_log_Logger());
   var level = $m_Lwvlet_log_LogLevel$WARN$();
   if ($n($p_Lwvlet_log_Logger___log__ju_logging_Logger(this$1)).isLoggable__ju_logging_Level__Z(level.Lwvlet_log_LogLevel__f_jlLevel)) {
-    $n($thiz.logger__Lwvlet_log_Logger()).log__Lwvlet_log_LogLevel__Lwvlet_log_LogSource__O__V($m_Lwvlet_log_LogLevel$WARN$(), new $c_Lwvlet_log_LogSource("", "WvletGenerator.scala", 535, 13), msg);
+    $n($thiz.logger__Lwvlet_log_Logger()).log__Lwvlet_log_LogLevel__Lwvlet_log_LogSource__O__V($m_Lwvlet_log_LogLevel$WARN$(), new $c_Lwvlet_log_LogSource("", "WvletGenerator.scala", 543, 13), msg);
   }
   var s$proxy11 = ("-- " + msg);
   return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy11);
@@ -119318,20 +119326,20 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__values__Lwvlet_lang_mod
   } else {
     var this$4 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("from");
     var d2 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws;
-    var d$proxy27 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$4, d2)), $ps_Lwvlet_lang_compiler_codegen_WvletGenerator__newBlock$1__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(rows));
-    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy27);
+    var d$proxy29 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$4, d2)), $ps_Lwvlet_lang_compiler_codegen_WvletGenerator__newBlock$1__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(rows));
+    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy29);
   }
   return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__code__Lwvlet_lang_model_SyntaxTreeNode__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, values, $x_1);
 }
 function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_model_plan_TopLevelStatement__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, s, sc) {
   if ((s instanceof $c_Lwvlet_lang_model_plan_ExecuteExpr)) {
-    var x130 = $as_Lwvlet_lang_model_plan_ExecuteExpr(s);
-    var d$proxy28 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["execute", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x130).Lwvlet_lang_model_plan_ExecuteExpr__f_expr, sc)])));
-    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy28);
+    var x131 = $as_Lwvlet_lang_model_plan_ExecuteExpr(s);
+    var d$proxy30 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["execute", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x131).Lwvlet_lang_model_plan_ExecuteExpr__f_expr, sc)])));
+    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy30);
   } else if ((s instanceof $c_Lwvlet_lang_model_plan_Import)) {
-    var x129 = $as_Lwvlet_lang_model_plan_Import(s);
-    var importRef = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x129).Lwvlet_lang_model_plan_Import__f_importRef, sc);
-    var this$2 = $n($n(x129).Lwvlet_lang_model_plan_Import__f_alias);
+    var x130 = $as_Lwvlet_lang_model_plan_Import(s);
+    var importRef = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x130).Lwvlet_lang_model_plan_Import__f_importRef, sc);
+    var this$2 = $n($n(x130).Lwvlet_lang_model_plan_Import__f_alias);
     if (this$2.isEmpty__Z()) {
       var alias = $m_s_None$();
     } else {
@@ -119339,7 +119347,7 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
       var a = $as_Lwvlet_lang_model_expr_NameExpr(x0);
       var alias = new $c_s_Some($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["as", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(a, sc)]))));
     }
-    var this$3 = $n($n(x129).Lwvlet_lang_model_plan_Import__f_fromSource);
+    var this$3 = $n($n(x130).Lwvlet_lang_model_plan_Import__f_fromSource);
     if (this$3.isEmpty__Z()) {
       var fromSource = $m_s_None$();
     } else {
@@ -119347,37 +119355,37 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
       var x = $as_Lwvlet_lang_model_expr_StringLiteral(x0$1);
       var fromSource = new $c_s_Some($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["from", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x, sc)]))));
     }
-    var d$proxy29 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["import", importRef, alias, fromSource])));
-    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy29);
+    var d$proxy31 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["import", importRef, alias, fromSource])));
+    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy31);
   } else if ((s instanceof $c_Lwvlet_lang_model_plan_ValDef)) {
-    var x128 = $as_Lwvlet_lang_model_plan_ValDef(s);
-    var name = $n($n(x128).Lwvlet_lang_model_plan_ValDef__f_name).Lwvlet_lang_compiler_TermName__f_name;
-    var body = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x128).Lwvlet_lang_model_plan_ValDef__f_expr, sc);
-    if ($n($n(x128).Lwvlet_lang_model_plan_ValDef__f_dataType).isUnknownType__Z()) {
+    var x129 = $as_Lwvlet_lang_model_plan_ValDef(s);
+    var name = $n($n(x129).Lwvlet_lang_model_plan_ValDef__f_name).Lwvlet_lang_compiler_TermName__f_name;
+    var body = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x129).Lwvlet_lang_model_plan_ValDef__f_expr, sc);
+    if ($n($n(x129).Lwvlet_lang_model_plan_ValDef__f_dataType).isUnknownType__Z()) {
       var nameAndType = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(name);
     } else {
       var this$7 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(name);
       var $x_2 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$7, ": "));
-      var this$8 = $n($n($n(x128).Lwvlet_lang_model_plan_ValDef__f_dataType).typeName__Lwvlet_lang_compiler_TypeName());
+      var this$8 = $n($n($n(x129).Lwvlet_lang_model_plan_ValDef__f_dataType).typeName__Lwvlet_lang_compiler_TypeName());
       var nameAndType = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_2, this$8.Lwvlet_lang_compiler_TypeName__f_name);
     }
-    var d$proxy30 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["val", nameAndType, "=", body])));
-    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy30);
+    var d$proxy32 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["val", nameAndType, "=", body])));
+    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy32);
   } else if ((s instanceof $c_Lwvlet_lang_model_plan_ModelDef)) {
-    var x127 = $as_Lwvlet_lang_model_plan_ModelDef(s);
+    var x128 = $as_Lwvlet_lang_model_plan_ModelDef(s);
     var $x_10 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
     var $x_9 = $m_sr_ScalaRunTime$();
-    var this$10 = $n($n(x127).Lwvlet_lang_model_plan_ModelDef__f_name);
+    var this$10 = $n($n(x128).Lwvlet_lang_model_plan_ModelDef__f_name);
     var this$11 = $n(this$10.qName__sci_List());
     var s$proxy12 = $f_sc_IterableOnceOps__mkString__T__T__T__T(this$11, "", ".", "");
     var this$15 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy12);
-    if ($n($n(x127).Lwvlet_lang_model_plan_ModelDef__f_params).isEmpty__Z()) {
+    if ($n($n(x128).Lwvlet_lang_model_plan_ModelDef__f_params).isEmpty__Z()) {
       var d2 = $m_s_None$();
     } else {
       var $x_7 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_6 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_5 = $m_sr_ScalaRunTime$();
-      var this$13 = $n($n(x127).Lwvlet_lang_model_plan_ModelDef__f_params);
+      var this$13 = $n($n(x128).Lwvlet_lang_model_plan_ModelDef__f_params);
       var f = ((x$2) => {
         var x$1 = $as_Lwvlet_lang_model_plan_DefArg(x$2);
         return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$1, sc);
@@ -119402,7 +119410,7 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
       var d2 = new $c_s_Some(value);
     }
     var $x_8 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__s_Option__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$15, d2);
-    var this$16 = $n($n(x127).Lwvlet_lang_model_plan_ModelDef__f_givenRelationType);
+    var this$16 = $n($n(x128).Lwvlet_lang_model_plan_ModelDef__f_givenRelationType);
     if (this$16.isEmpty__Z()) {
       var $x_3 = $m_s_None$();
     } else {
@@ -119410,22 +119418,22 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
       var t$1 = $as_Lwvlet_lang_model_RelationType(x0$4);
       var $x_3 = new $c_s_Some($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([": ", $n(t$1).typeName__Lwvlet_lang_compiler_TypeName()]))));
     }
-    var d$proxy31 = $x_10.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_9.genericWrapArray__O__sci_ArraySeq(new $ac_O(["model", $x_8, $x_3, "= {"])));
-    var this$20 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy31);
+    var d$proxy33 = $x_10.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_9.genericWrapArray__O__sci_ArraySeq(new $ac_O(["model", $x_8, $x_3, "= {"])));
+    var this$20 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy33);
     var this$18 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$LineBreak$();
-    var d2$1 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x127).Lwvlet_lang_model_plan_ModelDef__f_child, sc);
-    var d$proxy32 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$18, d2$1);
-    var d2$2 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy32);
+    var d2$1 = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x128).Lwvlet_lang_model_plan_ModelDef__f_child, sc);
+    var d$proxy34 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$18, d2$1);
+    var d2$2 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy34);
     var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$20, d2$2)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$LineBreak$())), "}")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$LineBreak$());
   } else if ((s instanceof $c_Lwvlet_lang_model_plan_TypeDef)) {
-    var x126 = $as_Lwvlet_lang_model_plan_TypeDef(s);
-    if ($n($n(x126).Lwvlet_lang_model_plan_TypeDef__f_params).isEmpty__Z()) {
+    var x127 = $as_Lwvlet_lang_model_plan_TypeDef(s);
+    if ($n($n(x127).Lwvlet_lang_model_plan_TypeDef__f_params).isEmpty__Z()) {
       var typeParams = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty;
     } else {
       var $x_14 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_13 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_12 = $m_sr_ScalaRunTime$();
-      var this$21 = $n($n(x126).Lwvlet_lang_model_plan_TypeDef__f_params);
+      var this$21 = $n($n(x127).Lwvlet_lang_model_plan_TypeDef__f_params);
       var f$1 = ((_$2) => {
         var _$2$1 = $as_Lwvlet_lang_model_DataType$TypeParameter(_$2);
         return $n(_$2$1).wvExpr__T();
@@ -119450,7 +119458,7 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
     }
     var $x_17 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
     var $x_16 = $m_sr_ScalaRunTime$();
-    var this$22 = $n($n(x126).Lwvlet_lang_model_plan_TypeDef__f_defContexts);
+    var this$22 = $n($n(x127).Lwvlet_lang_model_plan_TypeDef__f_defContexts);
     var f$2 = ((x$3) => {
       var x$4 = $as_Lwvlet_lang_model_plan_DefContext(x$3);
       return $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["in", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x$4).Lwvlet_lang_model_plan_DefContext__f_contextType, sc)])));
@@ -119472,7 +119480,7 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
       var $x_15 = h$2;
     }
     var defContexts = $x_17.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_16.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_15])));
-    var this$23 = $n($n(x126).Lwvlet_lang_model_plan_TypeDef__f_parent);
+    var this$23 = $n($n(x127).Lwvlet_lang_model_plan_TypeDef__f_parent);
     if (this$23.isEmpty__Z()) {
       var parent = $m_s_None$();
     } else {
@@ -119480,20 +119488,20 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
       var p = $as_Lwvlet_lang_model_expr_NameExpr(x0$9);
       var parent = new $c_s_Some($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["extends", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(p, sc)]))));
     }
-    var sep = ($n($n(x126).Lwvlet_lang_model_plan_TypeDef__f_elems).isEmpty__Z() ? $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty : "= ");
+    var sep = ($n($n(x127).Lwvlet_lang_model_plan_TypeDef__f_elems).isEmpty__Z() ? $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty : "= ");
     var $x_19 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
     var $x_18 = $m_sr_ScalaRunTime$();
-    var s$1 = $n($n(x126).Lwvlet_lang_model_plan_TypeDef__f_name).Lwvlet_lang_compiler_TypeName__f_name;
+    var s$1 = $n($n(x127).Lwvlet_lang_model_plan_TypeDef__f_name).Lwvlet_lang_compiler_TypeName__f_name;
     var this$25 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$1);
-    var d$proxy33 = $x_19.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_18.genericWrapArray__O__sci_ArraySeq(new $ac_O(["type", $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$25, typeParams), defContexts, parent, sep])));
-    var this$29 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy33);
+    var d$proxy35 = $x_19.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_18.genericWrapArray__O__sci_ArraySeq(new $ac_O(["type", $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$25, typeParams), defContexts, parent, sep])));
+    var this$29 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy35);
     var $x_22 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
     var $x_21 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-    var this$28 = $n($n(x126).Lwvlet_lang_model_plan_TypeDef__f_elems);
+    var this$28 = $n($n(x127).Lwvlet_lang_model_plan_TypeDef__f_elems);
     var f$3 = ((e$2) => {
       var e = $as_Lwvlet_lang_model_plan_TypeElem(e$2);
-      var d$proxy34 = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e, sc);
-      return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy34);
+      var d$proxy36 = $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e, sc);
+      return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy36);
     });
     if ((this$28 === $m_sci_Nil$())) {
       var $x_20 = $m_sci_Nil$();
@@ -119514,20 +119522,20 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
     var d2$3 = $x_22.indentedBrace__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_21.concat__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_20, $m_Lwvlet_lang_compiler_codegen_CodeFormatter$LineBreak$()));
     var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$29, d2$3);
   } else if ((s instanceof $c_Lwvlet_lang_model_plan_ShowQuery)) {
-    var x125 = $as_Lwvlet_lang_model_plan_ShowQuery(s);
-    var d$proxy35 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["show", "query", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x125).Lwvlet_lang_model_plan_ShowQuery__f_name, sc)])));
-    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy35);
+    var x126 = $as_Lwvlet_lang_model_plan_ShowQuery(s);
+    var d$proxy37 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["show", "query", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x126).Lwvlet_lang_model_plan_ShowQuery__f_name, sc)])));
+    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy37);
   } else if ((s instanceof $c_Lwvlet_lang_model_plan_UseSchema)) {
-    var x124 = $as_Lwvlet_lang_model_plan_UseSchema(s);
-    var d$proxy36 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["use", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x124).Lwvlet_lang_model_plan_UseSchema__f_schema, sc)])));
-    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy36);
+    var x125 = $as_Lwvlet_lang_model_plan_UseSchema(s);
+    var d$proxy38 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["use", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x125).Lwvlet_lang_model_plan_UseSchema__f_schema, sc)])));
+    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy38);
   } else if ((s instanceof $c_Lwvlet_lang_model_plan_ExplainPlan)) {
-    var x123 = $as_Lwvlet_lang_model_plan_ExplainPlan(s);
+    var x124 = $as_Lwvlet_lang_model_plan_ExplainPlan(s);
     var $x_24 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
     var $x_23 = $m_sr_ScalaRunTime$();
-    var l = $n(x123).Lwvlet_lang_model_plan_ExplainPlan__f_child;
-    var d$proxy37 = $x_24.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_23.genericWrapArray__O__sci_ArraySeq(new $ac_O(["explain", $p_Lwvlet_lang_compiler_codegen_WvletGenerator__toDoc$1__Lwvlet_lang_model_plan_LogicalPlan__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, l)])));
-    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy37);
+    var l = $n(x124).Lwvlet_lang_model_plan_ExplainPlan__f_child;
+    var d$proxy39 = $x_24.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_23.genericWrapArray__O__sci_ArraySeq(new $ac_O(["explain", $p_Lwvlet_lang_compiler_codegen_WvletGenerator__toDoc$1__Lwvlet_lang_model_plan_LogicalPlan__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, l)])));
+    var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy39);
   } else {
     var $x_26 = $f_Lwvlet_lang_model_SyntaxTreeNode__nodeName__T($n(s));
     var $x_25 = $n(s).span__J();
@@ -119537,17 +119545,17 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__statement__Lwvlet_lang_
 }
 function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_model_expr_NameExpr__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, e, sc) {
   if ((e instanceof $c_Lwvlet_lang_model_expr_DotRef)) {
-    var x269 = $as_Lwvlet_lang_model_expr_DotRef(e);
-    var this$2 = $n(x269);
-    var x271 = this$2.Lwvlet_lang_model_expr_DotRef__f_qualifier;
-    var this$3 = $n(x269);
-    var x272 = this$3.Lwvlet_lang_model_expr_DotRef__f_name;
-    $n(x269);
-    $n(x269);
-    return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x271, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("."))), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_model_expr_NameExpr__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x272, sc));
+    var x270 = $as_Lwvlet_lang_model_expr_DotRef(e);
+    var this$2 = $n(x270);
+    var x272 = this$2.Lwvlet_lang_model_expr_DotRef__f_qualifier;
+    var this$3 = $n(x270);
+    var x273 = this$3.Lwvlet_lang_model_expr_DotRef__f_name;
+    $n(x270);
+    $n(x270);
+    return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x272, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("."))), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_model_expr_NameExpr__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, x273, sc));
   } else if ((e instanceof $c_Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier)) {
-    var x268 = $as_Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier(e);
-    return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x268, sc);
+    var x269 = $as_Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier(e);
+    return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x269, sc);
   } else {
     var s$proxy25 = $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T($n(e));
     return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy25);
@@ -119555,11 +119563,11 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_m
 }
 function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__tableInput__Lwvlet_lang_model_plan_TableInput__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, e, sc) {
   if ((e instanceof $c_Lwvlet_lang_model_plan_TableRef)) {
-    var x277 = $as_Lwvlet_lang_model_plan_TableRef(e);
-    return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_model_expr_NameExpr__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x277).Lwvlet_lang_model_plan_TableRef__f_name, sc);
+    var x278 = $as_Lwvlet_lang_model_plan_TableRef(e);
+    return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_model_expr_NameExpr__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n(x278).Lwvlet_lang_model_plan_TableRef__f_name, sc);
   } else if ((e instanceof $c_Lwvlet_lang_model_plan_TableScan)) {
-    var x276 = $as_Lwvlet_lang_model_plan_TableScan(e);
-    return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_model_expr_NameExpr__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n($n(x276).Lwvlet_lang_model_plan_TableScan__f_name).toExpr__Lwvlet_lang_model_expr_NameExpr(), sc);
+    var x277 = $as_Lwvlet_lang_model_plan_TableScan(e);
+    return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__nameExpr__Lwvlet_lang_model_expr_NameExpr__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, $n($n(x277).Lwvlet_lang_model_plan_TableScan__f_name).toExpr__Lwvlet_lang_model_expr_NameExpr(), sc);
   } else {
     return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(e).sqlExpr__Lwvlet_lang_model_expr_Expression(), sc);
   }
@@ -119632,15 +119640,15 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__JoinItem$2__sr_LazyRef_
 function $ps_Lwvlet_lang_compiler_codegen_WvletGenerator__stripJoinBraces$1__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_model_plan_Relation(r) {
   var r$tailLocal1 = r;
   while (true) {
-    var x42 = r$tailLocal1;
-    if ((x42 instanceof $c_Lwvlet_lang_model_plan_BracedRelation)) {
-      var x43 = $as_Lwvlet_lang_model_plan_BracedRelation(x42);
-      if (($n(x43).Lwvlet_lang_model_plan_BracedRelation__f_child instanceof $c_Lwvlet_lang_model_plan_Join)) {
-        r$tailLocal1 = $n(x43).Lwvlet_lang_model_plan_BracedRelation__f_child;
+    var x43 = r$tailLocal1;
+    if ((x43 instanceof $c_Lwvlet_lang_model_plan_BracedRelation)) {
+      var x44 = $as_Lwvlet_lang_model_plan_BracedRelation(x43);
+      if (($n(x44).Lwvlet_lang_model_plan_BracedRelation__f_child instanceof $c_Lwvlet_lang_model_plan_Join)) {
+        r$tailLocal1 = $n(x44).Lwvlet_lang_model_plan_BracedRelation__f_child;
         continue;
       }
     }
-    return x42;
+    return x43;
   }
 }
 function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__collectLeftDeepJoinChain$1__sr_LazyRef__Lwvlet_lang_model_plan_Relation__s_Option($thiz, JoinItem$lzy1$3, rel) {
@@ -119662,16 +119670,16 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__collectLeftDeepJoinChai
       return $m_s_None$();
     }
     matchResult14: {
-      var x44 = joinType0;
+      var x45 = joinType0;
       var x$3 = $m_s_None$();
-      if ((x$3 === x44)) {
+      if ((x$3 === x45)) {
         var value = $n(j0).Lwvlet_lang_model_plan_Join__f_joinType;
         joinType0 = new $c_s_Some(value);
         break matchResult14;
       }
-      if ((x44 instanceof $c_s_Some)) {
-        var x45 = $as_s_Some(x44);
-        var t = $as_Lwvlet_lang_model_plan_JoinType($n(x45).s_Some__f_value);
+      if ((x45 instanceof $c_s_Some)) {
+        var x46 = $as_s_Some(x45);
+        var t = $as_Lwvlet_lang_model_plan_JoinType($n(x46).s_Some__f_value);
         var x$6 = $n(j0).Lwvlet_lang_model_plan_Join__f_joinType;
         if ((t === null)) {
           var $x_2 = (x$6 === null);
@@ -119685,26 +119693,26 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__collectLeftDeepJoinChai
           break matchResult14;
         }
       }
-      throw new $c_s_MatchError(x44);
+      throw new $c_s_MatchError(x45);
     }
     matchResult15: {
-      var x47 = asof0;
+      var x48 = asof0;
       var x$7 = $m_s_None$();
-      if ((x$7 === x47)) {
+      if ((x$7 === x48)) {
         var value$1 = $n(j0).Lwvlet_lang_model_plan_Join__f_asof;
         asof0 = new $c_s_Some(value$1);
         break matchResult15;
       }
-      if ((x47 instanceof $c_s_Some)) {
-        var x48 = $as_s_Some(x47);
-        var a = $uZ($n(x48).s_Some__f_value);
+      if ((x48 instanceof $c_s_Some)) {
+        var x49 = $as_s_Some(x48);
+        var a = $uZ($n(x49).s_Some__f_value);
         if ((a !== $n(j0).Lwvlet_lang_model_plan_Join__f_asof)) {
           return $m_s_None$();
         } else {
           break matchResult15;
         }
       }
-      throw new $c_s_MatchError(x47);
+      throw new $c_s_MatchError(x48);
     }
     items.prepend__O__scm_ListBuffer($n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__JoinItem$2__sr_LazyRef__Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$3$($thiz, JoinItem$lzy1$3)).apply__Lwvlet_lang_model_plan_JoinType__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_model_expr_JoinCriteria__Z__Lwvlet_lang_compiler_codegen_WvletGenerator$JoinItem$1($n(j0).Lwvlet_lang_model_plan_Join__f_joinType, $n(j0).Lwvlet_lang_model_plan_Join__f_right, $n(j0).Lwvlet_lang_model_plan_Join__f_cond, $n(j0).Lwvlet_lang_model_plan_Join__f_asof));
     cur = $ps_Lwvlet_lang_compiler_codegen_WvletGenerator__stripJoinBraces$1__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_model_plan_Relation($n(j0).Lwvlet_lang_model_plan_Join__f_left);
@@ -119799,10 +119807,10 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__joinCond$1__Lwvlet_lang
     return $m_s_None$();
   }
   if ($is_Lwvlet_lang_model_expr_JoinOnTheSameColumns(cond)) {
-    var x54 = $as_Lwvlet_lang_model_expr_JoinOnTheSameColumns(cond);
-    var this$1 = $n($n(x54).columns__sci_List());
+    var x55 = $as_Lwvlet_lang_model_expr_JoinOnTheSameColumns(cond);
+    var this$1 = $n($n(x55).columns__sci_List());
     if ((this$1.length__I() === 1)) {
-      var value = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["on", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($as_Lwvlet_lang_model_expr_Expression($n($n(x54).columns__sci_List()).head__O()), sc$5)])));
+      var value = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["on", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($as_Lwvlet_lang_model_expr_Expression($n($n(x55).columns__sci_List()).head__O()), sc$5)])));
       return new $c_s_Some(value);
     } else {
       var $x_6 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
@@ -119810,7 +119818,7 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__joinCond$1__Lwvlet_lang
       var $x_4 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_3 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_2 = $m_sr_ScalaRunTime$();
-      var this$4 = $n($n(x54).columns__sci_List());
+      var this$4 = $n($n(x55).columns__sci_List());
       var f = ((e) => {
         var e$1 = $as_Lwvlet_lang_model_expr_Expression(e);
         return $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e$1, sc$5);
@@ -119836,13 +119844,13 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__joinCond$1__Lwvlet_lang
     }
   }
   if ((cond instanceof $c_Lwvlet_lang_model_expr_JoinOn)) {
-    var x53 = $as_Lwvlet_lang_model_expr_JoinOn(cond);
-    var value$2 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["on", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x53).Lwvlet_lang_model_expr_JoinOn__f_expr, sc$5)])));
+    var x54 = $as_Lwvlet_lang_model_expr_JoinOn(cond);
+    var value$2 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["on", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x54).Lwvlet_lang_model_expr_JoinOn__f_expr, sc$5)])));
     return new $c_s_Some(value$2);
   }
   if ((cond instanceof $c_Lwvlet_lang_model_expr_JoinOnEq)) {
-    var x52 = $as_Lwvlet_lang_model_expr_JoinOnEq(cond);
-    var value$3 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["on", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_model_expr_Expression$().concatWithEq__sci_Seq__Lwvlet_lang_model_expr_Expression($n(x52).Lwvlet_lang_model_expr_JoinOnEq__f_keys), sc$5)])));
+    var x53 = $as_Lwvlet_lang_model_expr_JoinOnEq(cond);
+    var value$3 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["on", $thiz.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_model_expr_Expression$().concatWithEq__sci_Seq__Lwvlet_lang_model_expr_Expression($n(x53).Lwvlet_lang_model_expr_JoinOnEq__f_keys), sc$5)])));
     return new $c_s_Some(value$3);
   }
   throw new $c_s_MatchError(cond);
@@ -119852,8 +119860,8 @@ function $ps_Lwvlet_lang_compiler_codegen_WvletGenerator__newBlock$1__sci_List__
 }
 function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__doc$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, sc$29, e) {
   if ((e instanceof $c_Lwvlet_lang_model_expr_StringPart)) {
-    var x165 = $as_Lwvlet_lang_model_expr_StringPart(e);
-    var s = $n(x165).Lwvlet_lang_model_expr_StringPart__f_value;
+    var x166 = $as_Lwvlet_lang_model_expr_StringPart(e);
+    var s = $n(x166).Lwvlet_lang_model_expr_StringPart__f_value;
     return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s);
   } else {
     var this$3 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("$");
@@ -119867,14 +119875,14 @@ function $p_Lwvlet_lang_compiler_codegen_WvletGenerator__loop$1__Lwvlet_lang_com
     return $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty;
   }
   if ((lst instanceof $c_sci_$colon$colon)) {
-    var x170 = $as_sci_$colon$colon(lst);
-    var x171 = $as_Lwvlet_lang_model_expr_Expression($n(x170).sci_$colon$colon__f_head);
-    var x172 = $n(x170).sci_$colon$colon__f_next;
+    var x171 = $as_sci_$colon$colon(lst);
+    var x172 = $as_Lwvlet_lang_model_expr_Expression($n(x171).sci_$colon$colon__f_head);
+    var x173 = $n(x171).sci_$colon$colon__f_next;
     var x$3 = $m_sci_Nil$();
-    if (x$3.equals__O__Z(x172)) {
-      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__doc$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, sc$49, x171);
+    if (x$3.equals__O__Z(x173)) {
+      return $p_Lwvlet_lang_compiler_codegen_WvletGenerator__doc$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, sc$49, x172);
     }
-    return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__doc$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, sc$49, x171)), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__loop$1__Lwvlet_lang_compiler_codegen_SyntaxContext__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, sc$49, x172));
+    return $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($p_Lwvlet_lang_compiler_codegen_WvletGenerator__doc$1__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, sc$49, x172)), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__loop$1__Lwvlet_lang_compiler_codegen_SyntaxContext__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($thiz, sc$49, x173));
   }
   throw new $c_s_MatchError(lst);
 }
@@ -119937,16 +119945,16 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
   matchResult38: {
     var $x_1;
     if ((e instanceof $c_Lwvlet_lang_model_expr_UnresolvedGroupingKey)) {
-      var x266 = $as_Lwvlet_lang_model_expr_UnresolvedGroupingKey(e);
-      var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x266).Lwvlet_lang_model_expr_UnresolvedGroupingKey__f_child, sc);
+      var x267 = $as_Lwvlet_lang_model_expr_UnresolvedGroupingKey(e);
+      var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x267).Lwvlet_lang_model_expr_UnresolvedGroupingKey__f_child, sc);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_FunctionApply)) {
-      var x265 = $as_Lwvlet_lang_model_expr_FunctionApply(e);
-      var x156 = $n(x265).Lwvlet_lang_model_expr_FunctionApply__f_base;
-      if ($is_Lwvlet_lang_model_expr_Identifier(x156)) {
-        var x157 = $as_Lwvlet_lang_model_expr_Identifier(x156);
-        var this$1 = $n($n(x157).unquotedValue__T());
+      var x266 = $as_Lwvlet_lang_model_expr_FunctionApply(e);
+      var x157 = $n(x266).Lwvlet_lang_model_expr_FunctionApply__f_base;
+      if ($is_Lwvlet_lang_model_expr_Identifier(x157)) {
+        var x158 = $as_Lwvlet_lang_model_expr_Identifier(x157);
+        var this$1 = $n($n(x158).unquotedValue__T());
         _return$1: {
           var len = this$1.length;
           if ((len === 3)) {
@@ -119969,7 +119977,7 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
           }
         }
         if ($x_2) {
-          var this$2 = $n($n(x265).Lwvlet_lang_model_expr_FunctionApply__f_args);
+          var this$2 = $n($n(x266).Lwvlet_lang_model_expr_FunctionApply__f_args);
           var f = ((_$3) => {
             var _$3$1 = $as_Lwvlet_lang_model_expr_FunctionArg(_$3);
             return $n(_$3$1).Lwvlet_lang_model_expr_FunctionArg__f_value;
@@ -119993,20 +120001,20 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
           matchResult30: {
             var entries;
             if ((args.lengthCompare__I__I(2) === 0)) {
-              var x144 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(args, 0));
-              var x145 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(args, 1));
-              if ((x144 instanceof $c_Lwvlet_lang_model_expr_ArrayConstructor)) {
-                var x150 = $as_Lwvlet_lang_model_expr_ArrayConstructor(x144);
-                var this$8 = $n(x150);
-                var x152 = this$8.Lwvlet_lang_model_expr_ArrayConstructor__f_values;
-                $n(x150);
-                if ((x145 instanceof $c_Lwvlet_lang_model_expr_ArrayConstructor)) {
-                  var x146 = $as_Lwvlet_lang_model_expr_ArrayConstructor(x145);
-                  var this$11 = $n(x146);
-                  var x148 = this$11.Lwvlet_lang_model_expr_ArrayConstructor__f_values;
-                  $n(x146);
-                  var this$13 = $n(x152);
-                  var this$15 = $n($as_sci_List($f_sc_StrictOptimizedIterableOps__zip__sc_IterableOnce__O(this$13, x148)));
+              var x145 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(args, 0));
+              var x146 = $as_Lwvlet_lang_model_expr_Expression($f_sc_LinearSeqOps__apply__I__O(args, 1));
+              if ((x145 instanceof $c_Lwvlet_lang_model_expr_ArrayConstructor)) {
+                var x151 = $as_Lwvlet_lang_model_expr_ArrayConstructor(x145);
+                var this$8 = $n(x151);
+                var x153 = this$8.Lwvlet_lang_model_expr_ArrayConstructor__f_values;
+                $n(x151);
+                if ((x146 instanceof $c_Lwvlet_lang_model_expr_ArrayConstructor)) {
+                  var x147 = $as_Lwvlet_lang_model_expr_ArrayConstructor(x146);
+                  var this$11 = $n(x147);
+                  var x149 = this$11.Lwvlet_lang_model_expr_ArrayConstructor__f_values;
+                  $n(x147);
+                  var this$13 = $n(x153);
+                  var this$15 = $n($as_sci_List($f_sc_StrictOptimizedIterableOps__zip__sc_IterableOnce__O(this$13, x149)));
                   var f$1 = ((x$1) => {
                     var x$1$1 = $as_T2(x$1);
                     if ((x$1$1 !== null)) {
@@ -120046,11 +120054,11 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
               var entries = $m_sci_Nil$().prependedAll__sc_IterableOnce__sci_List(this$17);
               break matchResult30;
             }
-            var base = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x265).Lwvlet_lang_model_expr_FunctionApply__f_base, sc);
+            var base = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x266).Lwvlet_lang_model_expr_FunctionApply__f_base, sc);
             var $x_7 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
             var $x_6 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
             var $x_5 = $m_sr_ScalaRunTime$();
-            var this$19 = $n($n(x265).Lwvlet_lang_model_expr_FunctionApply__f_args);
+            var this$19 = $n($n(x266).Lwvlet_lang_model_expr_FunctionApply__f_args);
             var f$2 = ((x) => {
               var x$2 = $as_Lwvlet_lang_model_expr_FunctionArg(x);
               return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$2, sc);
@@ -120072,7 +120080,7 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
               var $x_4 = h$2;
             }
             var argsDoc = $x_7.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_6.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_5.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_4]))));
-            var this$20 = $n($n(x265).Lwvlet_lang_model_expr_FunctionApply__f_window);
+            var this$20 = $n($n(x266).Lwvlet_lang_model_expr_FunctionApply__f_window);
             if (this$20.isEmpty__Z()) {
               var w = $m_s_None$();
             } else {
@@ -120088,23 +120096,23 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       }
       matchResult31: {
         var base$2;
-        var x154 = $n(x265).Lwvlet_lang_model_expr_FunctionApply__f_base;
-        if ((x154 instanceof $c_Lwvlet_lang_model_expr_DoubleQuoteString)) {
-          var x155 = $as_Lwvlet_lang_model_expr_DoubleQuoteString(x154);
-          var unquotedValue = $n(x155).Lwvlet_lang_model_expr_DoubleQuoteString__f_unquotedValue;
-          $n(x155);
+        var x155 = $n(x266).Lwvlet_lang_model_expr_FunctionApply__f_base;
+        if ((x155 instanceof $c_Lwvlet_lang_model_expr_DoubleQuoteString)) {
+          var x156 = $as_Lwvlet_lang_model_expr_DoubleQuoteString(x155);
+          var unquotedValue = $n(x156).Lwvlet_lang_model_expr_DoubleQuoteString__f_unquotedValue;
+          $n(x156);
           var dataType = $m_Lwvlet_lang_model_DataType$StringType$();
-          var span_$_lo = $n(x155).Lwvlet_lang_model_expr_DoubleQuoteString__f_span_$lo;
-          var span_$_hi = $n(x155).Lwvlet_lang_model_expr_DoubleQuoteString__f_span_$hi;
+          var span_$_lo = $n(x156).Lwvlet_lang_model_expr_DoubleQuoteString__f_span_$lo;
+          var span_$_hi = $n(x156).Lwvlet_lang_model_expr_DoubleQuoteString__f_span_$hi;
           var base$2 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(new $c_Lwvlet_lang_model_expr_BackQuotedIdentifier(unquotedValue, dataType, span_$_lo, span_$_hi), sc);
           break matchResult31;
         }
-        var base$2 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x154, sc);
+        var base$2 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x155, sc);
       }
       var $x_11 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_10 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_9 = $m_sr_ScalaRunTime$();
-      var this$23 = $n($n(x265).Lwvlet_lang_model_expr_FunctionApply__f_args);
+      var this$23 = $n($n(x266).Lwvlet_lang_model_expr_FunctionApply__f_args);
       var f$3 = ((x$3$1) => {
         var x$4 = $as_Lwvlet_lang_model_expr_FunctionArg(x$3$1);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$4, sc);
@@ -120126,7 +120134,7 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var $x_8 = h$3;
       }
       var args$2 = $x_11.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_10.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_9.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_8]))));
-      var this$24 = $n($n(x265).Lwvlet_lang_model_expr_FunctionApply__f_window);
+      var this$24 = $n($n(x266).Lwvlet_lang_model_expr_FunctionApply__f_window);
       if (this$24.isEmpty__Z()) {
         var w$2 = $m_s_None$();
       } else {
@@ -120139,27 +120147,27 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_WindowApply)) {
-      var x264 = $as_Lwvlet_lang_model_expr_WindowApply(e);
-      var base$3 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x264).Lwvlet_lang_model_expr_WindowApply__f_base, sc);
-      var window = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x264).Lwvlet_lang_model_expr_WindowApply__f_window, sc);
+      var x265 = $as_Lwvlet_lang_model_expr_WindowApply(e);
+      var base$3 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x265).Lwvlet_lang_model_expr_WindowApply__f_base, sc);
+      var window = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x265).Lwvlet_lang_model_expr_WindowApply__f_window, sc);
       var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([base$3, window])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_FunctionArg)) {
-      var x263 = $as_Lwvlet_lang_model_expr_FunctionArg(e);
-      var $x_1 = ($n(x263).Lwvlet_lang_model_expr_FunctionArg__f_isDistinct ? $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["distinct", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x263).Lwvlet_lang_model_expr_FunctionArg__f_value, sc)]))) : this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x263).Lwvlet_lang_model_expr_FunctionArg__f_value, sc));
+      var x264 = $as_Lwvlet_lang_model_expr_FunctionArg(e);
+      var $x_1 = ($n(x264).Lwvlet_lang_model_expr_FunctionArg__f_isDistinct ? $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["distinct", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x264).Lwvlet_lang_model_expr_FunctionArg__f_value, sc)]))) : this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x264).Lwvlet_lang_model_expr_FunctionArg__f_value, sc));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Window)) {
-      var x262 = $as_Lwvlet_lang_model_expr_Window(e);
+      var x263 = $as_Lwvlet_lang_model_expr_Window(e);
       var s = new $c_scm_ListBuffer();
-      var this$26 = $n($n(x262).Lwvlet_lang_model_expr_Window__f_partitionBy);
+      var this$26 = $n($n(x263).Lwvlet_lang_model_expr_Window__f_partitionBy);
       if ((!this$26.isEmpty__Z())) {
         var $x_16 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_15 = $m_sr_ScalaRunTime$();
         var $x_14 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_13 = $m_sr_ScalaRunTime$();
-        var this$27 = $n($n(x262).Lwvlet_lang_model_expr_Window__f_partitionBy);
+        var this$27 = $n($n(x263).Lwvlet_lang_model_expr_Window__f_partitionBy);
         var f$4 = ((x$5$1) => {
           var x$6 = $as_Lwvlet_lang_model_expr_Expression(x$5$1);
           return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$6, sc);
@@ -120183,13 +120191,13 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var elem = $x_16.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_15.genericWrapArray__O__sci_ArraySeq(new $ac_O(["partition by", $x_14.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_13.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_12])))])));
         s.addOne__O__scm_ListBuffer(elem);
       }
-      var this$28 = $n($n(x262).Lwvlet_lang_model_expr_Window__f_orderBy);
+      var this$28 = $n($n(x263).Lwvlet_lang_model_expr_Window__f_orderBy);
       if ((!this$28.isEmpty__Z())) {
         var $x_21 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_20 = $m_sr_ScalaRunTime$();
         var $x_19 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_18 = $m_sr_ScalaRunTime$();
-        var this$29 = $n($n(x262).Lwvlet_lang_model_expr_Window__f_orderBy);
+        var this$29 = $n($n(x263).Lwvlet_lang_model_expr_Window__f_orderBy);
         var f$5 = ((x$6$1) => {
           var x$7 = $as_Lwvlet_lang_model_expr_SortItem(x$6$1);
           return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$7, sc);
@@ -120213,7 +120221,7 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var elem$1 = $x_21.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_20.genericWrapArray__O__sci_ArraySeq(new $ac_O(["order by", $x_19.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_18.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_17])))])));
         s.addOne__O__scm_ListBuffer(elem$1);
       }
-      var this$30 = $n($n(x262).Lwvlet_lang_model_expr_Window__f_frame);
+      var this$30 = $n($n(x263).Lwvlet_lang_model_expr_Window__f_frame);
       if ((!this$30.isEmpty__Z())) {
         var x0$14 = this$30.get__O();
         var f$6 = $as_Lwvlet_lang_model_expr_WindowFrame(x0$14);
@@ -120226,112 +120234,112 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Eq)) {
-      var x256 = $as_Lwvlet_lang_model_expr_Eq(e);
-      var this$34 = $n(x256);
-      var x258 = this$34.Lwvlet_lang_model_expr_Eq__f_left;
-      var this$35 = $n(x256);
-      var x259 = this$35.Lwvlet_lang_model_expr_Eq__f_right;
-      $n(x256);
-      if ((x259 instanceof $c_Lwvlet_lang_model_expr_NullLiteral)) {
-        var x261 = $as_Lwvlet_lang_model_expr_NullLiteral(x259);
-        var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x258, sc), "is", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x261, sc)])));
+      var x257 = $as_Lwvlet_lang_model_expr_Eq(e);
+      var this$34 = $n(x257);
+      var x259 = this$34.Lwvlet_lang_model_expr_Eq__f_left;
+      var this$35 = $n(x257);
+      var x260 = this$35.Lwvlet_lang_model_expr_Eq__f_right;
+      $n(x257);
+      if ((x260 instanceof $c_Lwvlet_lang_model_expr_NullLiteral)) {
+        var x262 = $as_Lwvlet_lang_model_expr_NullLiteral(x260);
+        var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x259, sc), "is", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x262, sc)])));
         break matchResult38;
       }
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_NotEq)) {
-      var x250 = $as_Lwvlet_lang_model_expr_NotEq(e);
-      var this$38 = $n(x250);
-      var x252 = this$38.Lwvlet_lang_model_expr_NotEq__f_left;
-      var this$39 = $n(x250);
-      var x253 = this$39.Lwvlet_lang_model_expr_NotEq__f_right;
-      $n(x250);
-      if ((x253 instanceof $c_Lwvlet_lang_model_expr_NullLiteral)) {
-        var x255 = $as_Lwvlet_lang_model_expr_NullLiteral(x253);
-        var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x252, sc), "is not", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x255, sc)])));
+      var x251 = $as_Lwvlet_lang_model_expr_NotEq(e);
+      var this$38 = $n(x251);
+      var x253 = this$38.Lwvlet_lang_model_expr_NotEq__f_left;
+      var this$39 = $n(x251);
+      var x254 = this$39.Lwvlet_lang_model_expr_NotEq__f_right;
+      $n(x251);
+      if ((x254 instanceof $c_Lwvlet_lang_model_expr_NullLiteral)) {
+        var x256 = $as_Lwvlet_lang_model_expr_NullLiteral(x254);
+        var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x253, sc), "is not", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x256, sc)])));
         break matchResult38;
       }
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_IsNull)) {
-      var x246 = $as_Lwvlet_lang_model_expr_IsNull(e);
-      var this$42 = $n(x246);
-      var x248 = this$42.Lwvlet_lang_model_expr_IsNull__f_child;
-      $n(x246);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x248, sc), "is null"])));
+      var x247 = $as_Lwvlet_lang_model_expr_IsNull(e);
+      var this$42 = $n(x247);
+      var x249 = this$42.Lwvlet_lang_model_expr_IsNull__f_child;
+      $n(x247);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x249, sc), "is null"])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_IsNotNull)) {
-      var x242 = $as_Lwvlet_lang_model_expr_IsNotNull(e);
-      var this$45 = $n(x242);
-      var x244 = this$45.Lwvlet_lang_model_expr_IsNotNull__f_child;
-      $n(x242);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x244, sc), "is not null"])));
+      var x243 = $as_Lwvlet_lang_model_expr_IsNotNull(e);
+      var this$45 = $n(x243);
+      var x245 = this$45.Lwvlet_lang_model_expr_IsNotNull__f_child;
+      $n(x243);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x245, sc), "is not null"])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_DistinctFrom)) {
-      var x237 = $as_Lwvlet_lang_model_expr_DistinctFrom(e);
-      var this$48 = $n(x237);
-      var x239 = this$48.Lwvlet_lang_model_expr_DistinctFrom__f_left;
-      var this$49 = $n(x237);
-      var x240 = this$49.Lwvlet_lang_model_expr_DistinctFrom__f_right;
-      $n(x237);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x239, sc), "!=", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x240, sc)])));
+      var x238 = $as_Lwvlet_lang_model_expr_DistinctFrom(e);
+      var this$48 = $n(x238);
+      var x240 = this$48.Lwvlet_lang_model_expr_DistinctFrom__f_left;
+      var this$49 = $n(x238);
+      var x241 = this$49.Lwvlet_lang_model_expr_DistinctFrom__f_right;
+      $n(x238);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x240, sc), "!=", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x241, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_NotDistinctFrom)) {
-      var x232 = $as_Lwvlet_lang_model_expr_NotDistinctFrom(e);
-      var this$52 = $n(x232);
-      var x234 = this$52.Lwvlet_lang_model_expr_NotDistinctFrom__f_left;
-      var this$53 = $n(x232);
-      var x235 = this$53.Lwvlet_lang_model_expr_NotDistinctFrom__f_right;
-      $n(x232);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x234, sc), "=", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x235, sc)])));
+      var x233 = $as_Lwvlet_lang_model_expr_NotDistinctFrom(e);
+      var this$52 = $n(x233);
+      var x235 = this$52.Lwvlet_lang_model_expr_NotDistinctFrom__f_left;
+      var this$53 = $n(x233);
+      var x236 = this$53.Lwvlet_lang_model_expr_NotDistinctFrom__f_right;
+      $n(x233);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x235, sc), "=", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x236, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_ArithmeticUnaryExpr)) {
-      var x231 = $as_Lwvlet_lang_model_expr_ArithmeticUnaryExpr(e);
-      var x158 = $n(x231).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_sign;
+      var x232 = $as_Lwvlet_lang_model_expr_ArithmeticUnaryExpr(e);
+      var x159 = $n(x232).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_sign;
       var x$7$1 = $s_Lwvlet_lang_model_expr_Sign$__NoSign__Lwvlet_lang_model_expr_Sign();
       if ((x$7$1 === null)) {
-        var $x_22 = (x158 === null);
+        var $x_22 = (x159 === null);
       } else {
         var this$55 = $n(x$7$1);
-        var $x_22 = (this$55 === x158);
+        var $x_22 = (this$55 === x159);
       }
       if ($x_22) {
-        var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x231).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_child, sc);
+        var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x232).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_child, sc);
         break matchResult38;
       }
       var x$9 = $s_Lwvlet_lang_model_expr_Sign$__Positive__Lwvlet_lang_model_expr_Sign();
       if ((x$9 === null)) {
-        var $x_23 = (x158 === null);
+        var $x_23 = (x159 === null);
       } else {
         var this$56 = $n(x$9);
-        var $x_23 = (this$56 === x158);
+        var $x_23 = (this$56 === x159);
       }
       if ($x_23) {
         var this$58 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("+");
-        var d2 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x231).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_child, sc);
+        var d2 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x232).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_child, sc);
         var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$58, d2);
         break matchResult38;
       }
       var x$11 = $s_Lwvlet_lang_model_expr_Sign$__Negative__Lwvlet_lang_model_expr_Sign();
       if ((x$11 === null)) {
-        var $x_24 = (x158 === null);
+        var $x_24 = (x159 === null);
       } else {
         var this$59 = $n(x$11);
-        var $x_24 = (this$59 === x158);
+        var $x_24 = (this$59 === x159);
       }
       if ($x_24) {
         var this$61 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("-");
-        var d2$1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x231).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_child, sc);
+        var d2$1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x232).Lwvlet_lang_model_expr_ArithmeticUnaryExpr__f_child, sc);
         var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$61, d2$1);
         break matchResult38;
       }
-      throw new $c_s_MatchError(x158);
+      throw new $c_s_MatchError(x159);
     }
     if ($is_Lwvlet_lang_model_expr_LikeExpression(e)) {
-      var x230 = $as_Lwvlet_lang_model_expr_LikeExpression(e);
-      var this$62 = $n($n(x230).escape__s_Option());
+      var x231 = $as_Lwvlet_lang_model_expr_LikeExpression(e);
+      var this$62 = $n($n(x231).escape__s_Option());
       if (this$62.isEmpty__Z()) {
         var this$64 = $m_s_None$();
       } else {
@@ -120340,75 +120348,75 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var this$64 = new $c_s_Some($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("escape"))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e$1, sc)));
       }
       var escapeClause = $as_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc((this$64.isEmpty__Z() ? $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty : this$64.get__O()));
-      var $x_25 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x230).left__Lwvlet_lang_model_expr_Expression(), sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws));
-      var s$proxy13 = $n(x230).operatorName__T();
-      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_25, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy13))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x230).right__Lwvlet_lang_model_expr_Expression(), sc))), escapeClause);
+      var $x_25 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x231).left__Lwvlet_lang_model_expr_Expression(), sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws));
+      var s$proxy13 = $n(x231).operatorName__T();
+      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_25, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy13))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x231).right__Lwvlet_lang_model_expr_Expression(), sc))), escapeClause);
       break matchResult38;
     }
     if ($is_Lwvlet_lang_model_expr_RLikeExpression(e)) {
-      var x229 = $as_Lwvlet_lang_model_expr_RLikeExpression(e);
-      if ((x229 instanceof $c_Lwvlet_lang_model_expr_RLike)) {
-        $as_Lwvlet_lang_model_expr_RLike(x229);
+      var x230 = $as_Lwvlet_lang_model_expr_RLikeExpression(e);
+      if ((x230 instanceof $c_Lwvlet_lang_model_expr_RLike)) {
+        $as_Lwvlet_lang_model_expr_RLike(x230);
         var this$67 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("regexp_matches");
-        var d2$2 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x229).left__Lwvlet_lang_model_expr_Expression(), sc), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x229).right__Lwvlet_lang_model_expr_Expression(), sc)]))));
+        var d2$2 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x230).left__Lwvlet_lang_model_expr_Expression(), sc), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x230).right__Lwvlet_lang_model_expr_Expression(), sc)]))));
         var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$67, d2$2);
         break matchResult38;
       }
-      if ((x229 instanceof $c_Lwvlet_lang_model_expr_NotRLike)) {
-        $as_Lwvlet_lang_model_expr_NotRLike(x229);
+      if ((x230 instanceof $c_Lwvlet_lang_model_expr_NotRLike)) {
+        $as_Lwvlet_lang_model_expr_NotRLike(x230);
         var this$69 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("not");
         var d2$3 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws;
-        var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$69, d2$3)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("regexp_matches"))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x229).left__Lwvlet_lang_model_expr_Expression(), sc), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x229).right__Lwvlet_lang_model_expr_Expression(), sc)])))));
+        var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$69, d2$3)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("regexp_matches"))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x230).left__Lwvlet_lang_model_expr_Expression(), sc), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x230).right__Lwvlet_lang_model_expr_Expression(), sc)])))));
         break matchResult38;
       }
-      throw new $c_s_MatchError(x229);
+      throw new $c_s_MatchError(x230);
     }
     if ($is_Lwvlet_lang_model_expr_LogicalConditionalExpression(e)) {
-      var x228 = $as_Lwvlet_lang_model_expr_LogicalConditionalExpression(e);
-      var $x_26 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x228).left__Lwvlet_lang_model_expr_Expression(), sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$()));
-      var s$proxy14 = $n(x228).operatorName__T();
-      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_26, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy14))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x228).right__Lwvlet_lang_model_expr_Expression(), sc));
+      var x229 = $as_Lwvlet_lang_model_expr_LogicalConditionalExpression(e);
+      var $x_26 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x229).left__Lwvlet_lang_model_expr_Expression(), sc)), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$()));
+      var s$proxy14 = $n(x229).operatorName__T();
+      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_26, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy14))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x229).right__Lwvlet_lang_model_expr_Expression(), sc));
       break matchResult38;
     }
     if ($is_Lwvlet_lang_model_expr_BinaryExpression(e)) {
-      var x227 = $as_Lwvlet_lang_model_expr_BinaryExpression(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x227).left__Lwvlet_lang_model_expr_Expression(), sc), $n(x227).operatorName__T(), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x227).right__Lwvlet_lang_model_expr_Expression(), sc)])));
+      var x228 = $as_Lwvlet_lang_model_expr_BinaryExpression(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x228).left__Lwvlet_lang_model_expr_Expression(), sc), $n(x228).operatorName__T(), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x228).right__Lwvlet_lang_model_expr_Expression(), sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_StringPart)) {
-      var x226 = $as_Lwvlet_lang_model_expr_StringPart(e);
-      var this$72 = $n(x226);
+      var x227 = $as_Lwvlet_lang_model_expr_StringPart(e);
+      var this$72 = $n(x227);
       var s$proxy15 = this$72.Lwvlet_lang_model_expr_StringPart__f_value;
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy15);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_IntervalLiteral)) {
-      var x225 = $as_Lwvlet_lang_model_expr_IntervalLiteral(e);
-      var s$4 = $m_Lwvlet_lang_model_expr_StringLiteral$().fromString__T__J__Lwvlet_lang_model_expr_StringLiteral($n(x225).stringValue__T(), $n(x225).Lwvlet_lang_model_expr_IntervalLiteral__f_span_$lo, $n(x225).Lwvlet_lang_model_expr_IntervalLiteral__f_span_$hi);
+      var x226 = $as_Lwvlet_lang_model_expr_IntervalLiteral(e);
+      var s$4 = $m_Lwvlet_lang_model_expr_StringLiteral$().fromString__T__J__Lwvlet_lang_model_expr_StringLiteral($n(x226).unquotedValue__T(), $n(x226).Lwvlet_lang_model_expr_IntervalLiteral__f_span_$lo, $n(x226).Lwvlet_lang_model_expr_IntervalLiteral__f_span_$hi);
       var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(s$4, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(":interval"));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_GenericLiteral)) {
-      var x224 = $as_Lwvlet_lang_model_expr_GenericLiteral(e);
-      var s$proxy16 = (($n($n(x224).Lwvlet_lang_model_expr_GenericLiteral__f_value).stringValue__T() + ":") + $n($n(x224).Lwvlet_lang_model_expr_GenericLiteral__f_literalType).typeName__Lwvlet_lang_compiler_TypeName());
+      var x225 = $as_Lwvlet_lang_model_expr_GenericLiteral(e);
+      var s$proxy16 = (($n($n(x225).Lwvlet_lang_model_expr_GenericLiteral__f_value).stringValue__T() + ":") + $n($n(x225).Lwvlet_lang_model_expr_GenericLiteral__f_literalType).typeName__Lwvlet_lang_compiler_TypeName());
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy16);
       break matchResult38;
     }
     if ($is_Lwvlet_lang_model_expr_Literal(e)) {
-      var x223 = $as_Lwvlet_lang_model_expr_Literal(e);
-      var s$proxy17 = $n(x223).stringValue__T();
+      var x224 = $as_Lwvlet_lang_model_expr_Literal(e);
+      var s$proxy17 = $n(x224).stringValue__T();
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy17);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier)) {
-      var x222 = $as_Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier(e);
-      var prefixDoc = ($f_Lwvlet_lang_model_expr_NameExpr__isEmpty__Z($n($n(x222).Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier__f_prefix)) ? new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("") : this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x222).Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier__f_prefix, sc));
-      var this$82 = $n($n(x222).Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier__f_parts);
+      var x223 = $as_Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier(e);
+      var prefixDoc = ($f_Lwvlet_lang_model_expr_NameExpr__isEmpty__Z($n($n(x223).Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier__f_prefix)) ? new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("") : this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x223).Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier__f_prefix, sc));
+      var this$82 = $n($n(x223).Lwvlet_lang_model_expr_BackquoteInterpolatedIdentifier__f_parts);
       var f$7 = ((x$1$2) => {
         var x$1$3 = $as_Lwvlet_lang_model_expr_Expression(x$1$2);
         if ((x$1$3 instanceof $c_Lwvlet_lang_model_expr_StringPart)) {
-          var x163 = $as_Lwvlet_lang_model_expr_StringPart(x$1$3);
-          var s$2 = $n(x163).Lwvlet_lang_model_expr_StringPart__f_value;
+          var x164 = $as_Lwvlet_lang_model_expr_StringPart(x$1$3);
+          var s$2 = $n(x164).Lwvlet_lang_model_expr_StringPart__f_value;
           return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$2);
         } else {
           var this$80 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("${");
@@ -120436,30 +120444,30 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_BackQuotedIdentifier)) {
-      var x221 = $as_Lwvlet_lang_model_expr_BackQuotedIdentifier(e);
-      var s$proxy18 = (("`" + $n(x221).Lwvlet_lang_model_expr_BackQuotedIdentifier__f_unquotedValue) + "`");
+      var x222 = $as_Lwvlet_lang_model_expr_BackQuotedIdentifier(e);
+      var s$proxy18 = (("`" + $n(x222).Lwvlet_lang_model_expr_BackQuotedIdentifier__f_unquotedValue) + "`");
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy18);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Wildcard)) {
-      var x220 = $as_Lwvlet_lang_model_expr_Wildcard(e);
-      var this$86 = $n(x220);
+      var x221 = $as_Lwvlet_lang_model_expr_Wildcard(e);
+      var this$86 = $n(x221);
       var s$proxy19 = $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T(this$86);
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy19);
       break matchResult38;
     }
     if ($is_Lwvlet_lang_model_expr_Identifier(e)) {
-      var x219 = $as_Lwvlet_lang_model_expr_Identifier(e);
-      var s$proxy20 = $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T($n(x219));
+      var x220 = $as_Lwvlet_lang_model_expr_Identifier(e);
+      var s$proxy20 = $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T($n(x220));
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy20);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_SortItem)) {
-      var x218 = $as_Lwvlet_lang_model_expr_SortItem(e);
+      var x219 = $as_Lwvlet_lang_model_expr_SortItem(e);
       var $x_31 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_30 = $m_sr_ScalaRunTime$();
-      var $x_29 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x218).Lwvlet_lang_model_expr_SortItem__f_sortKey, sc);
-      var this$89 = $n($n(x218).Lwvlet_lang_model_expr_SortItem__f_ordering);
+      var $x_29 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x219).Lwvlet_lang_model_expr_SortItem__f_sortKey, sc);
+      var this$89 = $n($n(x219).Lwvlet_lang_model_expr_SortItem__f_ordering);
       if (this$89.isEmpty__Z()) {
         var $x_28 = $m_s_None$();
       } else {
@@ -120468,7 +120476,7 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var s$3 = $n(x$8).Lwvlet_lang_model_expr_SortOrdering__f_expr;
         var $x_28 = new $c_s_Some(new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$3));
       }
-      var this$91 = $n($n(x218).Lwvlet_lang_model_expr_SortItem__f_nullOrdering);
+      var this$91 = $n($n(x219).Lwvlet_lang_model_expr_SortItem__f_nullOrdering);
       if (this$91.isEmpty__Z()) {
         var $x_27 = $m_s_None$();
       } else {
@@ -120481,20 +120489,20 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Alias)) {
-      var x217 = $as_Lwvlet_lang_model_expr_Alias(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x217).Lwvlet_lang_model_expr_Alias__f_expr, sc), "as", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x217).Lwvlet_lang_model_expr_Alias__f_nameExpr, sc)])));
+      var x218 = $as_Lwvlet_lang_model_expr_Alias(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x218).Lwvlet_lang_model_expr_Alias__f_expr, sc), "as", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x218).Lwvlet_lang_model_expr_Alias__f_nameExpr, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_SingleColumn)) {
-      var x216 = $as_Lwvlet_lang_model_expr_SingleColumn(e);
-      var left$5 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x216).Lwvlet_lang_model_expr_SingleColumn__f_expr, sc);
+      var x217 = $as_Lwvlet_lang_model_expr_SingleColumn(e);
+      var left$5 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x217).Lwvlet_lang_model_expr_SingleColumn__f_expr, sc);
       var leftStr = $n(this.Lwvlet_lang_compiler_codegen_WvletGenerator__f_formatter).render__I__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__T(0, left$5);
-      if ($f_Lwvlet_lang_model_expr_NameExpr__isEmpty__Z($n($n(x216).Lwvlet_lang_model_expr_SingleColumn__f_nameExpr))) {
+      if ($f_Lwvlet_lang_model_expr_NameExpr__isEmpty__Z($n($n(x217).Lwvlet_lang_model_expr_SingleColumn__f_nameExpr))) {
         var $x_1 = left$5;
         break matchResult38;
-      } else if ((leftStr !== $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T($n($n(x216).Lwvlet_lang_model_expr_SingleColumn__f_nameExpr)))) {
-        var d$proxy38 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(left$5), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T($n($n(x216).Lwvlet_lang_model_expr_SingleColumn__f_nameExpr)));
-        var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy38);
+      } else if ((leftStr !== $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T($n($n(x217).Lwvlet_lang_model_expr_SingleColumn__f_nameExpr)))) {
+        var d$proxy40 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(left$5), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$WhiteSpaceOrNewLine$())), "as")), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_ws)), $f_Lwvlet_lang_model_expr_NameExpr__toWvletAttributeName__T($n($n(x217).Lwvlet_lang_model_expr_SingleColumn__f_nameExpr)));
+        var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy40);
         break matchResult38;
       } else {
         var $x_1 = left$5;
@@ -120502,24 +120510,24 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       }
     }
     if ($is_Lwvlet_lang_model_expr_Attribute(e)) {
-      var x215 = $as_Lwvlet_lang_model_expr_Attribute(e);
-      var s$proxy21 = $n(x215).fullName__T();
+      var x216 = $as_Lwvlet_lang_model_expr_Attribute(e);
+      var s$proxy21 = $n(x216).fullName__T();
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy21);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_TypedExpression)) {
-      var x214 = $as_Lwvlet_lang_model_expr_TypedExpression(e);
-      var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x214).Lwvlet_lang_model_expr_TypedExpression__f_child, sc);
+      var x215 = $as_Lwvlet_lang_model_expr_TypedExpression(e);
+      var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x215).Lwvlet_lang_model_expr_TypedExpression__f_child, sc);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_ParenthesizedExpression)) {
-      var x213 = $as_Lwvlet_lang_model_expr_ParenthesizedExpression(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x213).Lwvlet_lang_model_expr_ParenthesizedExpression__f_child, sc));
+      var x214 = $as_Lwvlet_lang_model_expr_ParenthesizedExpression(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x214).Lwvlet_lang_model_expr_ParenthesizedExpression__f_child, sc));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_InterpolatedString)) {
-      var x212 = $as_Lwvlet_lang_model_expr_InterpolatedString(e);
-      var this$95 = $n($n(x212).Lwvlet_lang_model_expr_InterpolatedString__f_prefix);
+      var x213 = $as_Lwvlet_lang_model_expr_InterpolatedString(e);
+      var this$95 = $n($n(x213).Lwvlet_lang_model_expr_InterpolatedString__f_prefix);
       if ($f_Lwvlet_lang_model_expr_NameExpr__isEmpty__Z(this$95)) {
         var this$97 = $m_s_None$();
       } else {
@@ -120527,37 +120535,37 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var this$97 = new $c_s_Some(value);
       }
       var prefix = $as_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc((this$97.isEmpty__Z() ? $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().Lwvlet_lang_compiler_codegen_CodeFormatter$__f_empty : this$97.get__O()));
-      var quote = ($n(x212).Lwvlet_lang_model_expr_InterpolatedString__f_isTripleQuote ? new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("\"\"\"") : new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("\""));
-      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(prefix), quote)), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__loop$1__Lwvlet_lang_compiler_codegen_SyntaxContext__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, sc, $n(x212).Lwvlet_lang_model_expr_InterpolatedString__f_parts))), quote);
+      var quote = ($n(x213).Lwvlet_lang_model_expr_InterpolatedString__f_isTripleQuote ? new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("\"\"\"") : new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("\""));
+      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(prefix), quote)), $p_Lwvlet_lang_compiler_codegen_WvletGenerator__loop$1__Lwvlet_lang_compiler_codegen_SyntaxContext__sci_List__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, sc, $n(x213).Lwvlet_lang_model_expr_InterpolatedString__f_parts))), quote);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_SubQueryExpression)) {
-      var x211 = $as_Lwvlet_lang_model_expr_SubQueryExpression(e);
-      var wv = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, $n(x211).Lwvlet_lang_model_expr_SubQueryExpression__f_query, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$());
+      var x212 = $as_Lwvlet_lang_model_expr_SubQueryExpression(e);
+      var wv = $p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, $n(x212).Lwvlet_lang_model_expr_SubQueryExpression__f_query, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$());
       var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().codeBlock__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(wv);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_IfExpr)) {
-      var x210 = $as_Lwvlet_lang_model_expr_IfExpr(e);
+      var x211 = $as_Lwvlet_lang_model_expr_IfExpr(e);
       var $x_35 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_34 = $m_sr_ScalaRunTime$();
-      var $x_33 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x210).Lwvlet_lang_model_expr_IfExpr__f_cond, sc);
-      var d$proxy39 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x210).Lwvlet_lang_model_expr_IfExpr__f_onTrue, sc);
-      var $x_32 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Block(d$proxy39);
-      var d$proxy40 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x210).Lwvlet_lang_model_expr_IfExpr__f_onFalse, sc);
-      var $x_1 = $x_35.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_34.genericWrapArray__O__sci_ArraySeq(new $ac_O(["if", $x_33, "then", $x_32, "else", new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Block(d$proxy40)])));
+      var $x_33 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x211).Lwvlet_lang_model_expr_IfExpr__f_cond, sc);
+      var d$proxy41 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x211).Lwvlet_lang_model_expr_IfExpr__f_onTrue, sc);
+      var $x_32 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Block(d$proxy41);
+      var d$proxy42 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x211).Lwvlet_lang_model_expr_IfExpr__f_onFalse, sc);
+      var $x_1 = $x_35.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_34.genericWrapArray__O__sci_ArraySeq(new $ac_O(["if", $x_33, "then", $x_32, "else", new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Block(d$proxy42)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Not)) {
-      var x209 = $as_Lwvlet_lang_model_expr_Not(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["not", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x209).Lwvlet_lang_model_expr_Not__f_child, sc)])));
+      var x210 = $as_Lwvlet_lang_model_expr_Not(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["not", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x210).Lwvlet_lang_model_expr_Not__f_child, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_ListExpr)) {
-      var x208 = $as_Lwvlet_lang_model_expr_ListExpr(e);
+      var x209 = $as_Lwvlet_lang_model_expr_ListExpr(e);
       var $x_38 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_37 = $m_sr_ScalaRunTime$();
-      var this$102 = $n($n(x208).Lwvlet_lang_model_expr_ListExpr__f_exprs);
+      var this$102 = $n($n(x209).Lwvlet_lang_model_expr_ListExpr__f_exprs);
       var f$8 = ((x$15) => {
         var x$12 = $as_Lwvlet_lang_model_expr_Expression(x$15);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$12, sc);
@@ -120582,26 +120590,26 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_DotRef)) {
-      var x200 = $as_Lwvlet_lang_model_expr_DotRef(e);
-      var this$104 = $n(x200);
-      var x202 = this$104.Lwvlet_lang_model_expr_DotRef__f_qualifier;
-      var this$105 = $n(x200);
-      var x203 = this$105.Lwvlet_lang_model_expr_DotRef__f_name;
-      $n(x200);
-      $n(x200);
-      if ((x202 !== null)) {
-        if ((x203 !== null)) {
-          var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x202, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("."))), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x203, sc));
+      var x201 = $as_Lwvlet_lang_model_expr_DotRef(e);
+      var this$104 = $n(x201);
+      var x203 = this$104.Lwvlet_lang_model_expr_DotRef__f_qualifier;
+      var this$105 = $n(x201);
+      var x204 = this$105.Lwvlet_lang_model_expr_DotRef__f_name;
+      $n(x201);
+      $n(x201);
+      if ((x203 !== null)) {
+        if ((x204 !== null)) {
+          var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x203, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("."))), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x204, sc));
           break matchResult38;
         }
       }
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_In)) {
-      var x199 = $as_Lwvlet_lang_model_expr_In(e);
-      var left$6 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x199).Lwvlet_lang_model_expr_In__f_a, sc);
+      var x200 = $as_Lwvlet_lang_model_expr_In(e);
+      var left$6 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x200).Lwvlet_lang_model_expr_In__f_a, sc);
       var $x_41 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_40 = $m_sr_ScalaRunTime$();
-      var this$109 = $n($n(x199).Lwvlet_lang_model_expr_In__f_list);
+      var this$109 = $n($n(x200).Lwvlet_lang_model_expr_In__f_list);
       var f$9 = ((x$16) => {
         var x$13 = $as_Lwvlet_lang_model_expr_Expression(x$16);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$13, sc);
@@ -120627,11 +120635,11 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_NotIn)) {
-      var x198 = $as_Lwvlet_lang_model_expr_NotIn(e);
-      var left$7 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x198).Lwvlet_lang_model_expr_NotIn__f_a, sc);
+      var x199 = $as_Lwvlet_lang_model_expr_NotIn(e);
+      var left$7 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x199).Lwvlet_lang_model_expr_NotIn__f_a, sc);
       var $x_44 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_43 = $m_sr_ScalaRunTime$();
-      var this$110 = $n($n(x198).Lwvlet_lang_model_expr_NotIn__f_list);
+      var this$110 = $n($n(x199).Lwvlet_lang_model_expr_NotIn__f_list);
       var f$10 = ((x$17) => {
         var x$14 = $as_Lwvlet_lang_model_expr_Expression(x$17);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$14, sc);
@@ -120657,11 +120665,11 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_TupleIn)) {
-      var x197 = $as_Lwvlet_lang_model_expr_TupleIn(e);
-      var left$8 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x197).Lwvlet_lang_model_expr_TupleIn__f_tuple, sc);
+      var x198 = $as_Lwvlet_lang_model_expr_TupleIn(e);
+      var left$8 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x198).Lwvlet_lang_model_expr_TupleIn__f_tuple, sc);
       var $x_47 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_46 = $m_sr_ScalaRunTime$();
-      var this$111 = $n($n(x197).Lwvlet_lang_model_expr_TupleIn__f_list);
+      var this$111 = $n($n(x198).Lwvlet_lang_model_expr_TupleIn__f_list);
       var f$11 = ((x$18) => {
         var x$19 = $as_Lwvlet_lang_model_expr_Expression(x$18);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$19, sc);
@@ -120687,11 +120695,11 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_TupleNotIn)) {
-      var x196 = $as_Lwvlet_lang_model_expr_TupleNotIn(e);
-      var left$9 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x196).Lwvlet_lang_model_expr_TupleNotIn__f_tuple, sc);
+      var x197 = $as_Lwvlet_lang_model_expr_TupleNotIn(e);
+      var left$9 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x197).Lwvlet_lang_model_expr_TupleNotIn__f_tuple, sc);
       var $x_50 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_49 = $m_sr_ScalaRunTime$();
-      var this$112 = $n($n(x196).Lwvlet_lang_model_expr_TupleNotIn__f_list);
+      var this$112 = $n($n(x197).Lwvlet_lang_model_expr_TupleNotIn__f_list);
       var f$12 = ((x$19$1) => {
         var x$20 = $as_Lwvlet_lang_model_expr_Expression(x$19$1);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$20, sc);
@@ -120717,30 +120725,30 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_TupleInRelation)) {
-      var x195 = $as_Lwvlet_lang_model_expr_TupleInRelation(e);
-      var left$10 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x195).Lwvlet_lang_model_expr_TupleInRelation__f_tuple, sc);
-      var right$7 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().codeBlock__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, $n(x195).Lwvlet_lang_model_expr_TupleInRelation__f_in, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$()));
+      var x196 = $as_Lwvlet_lang_model_expr_TupleInRelation(e);
+      var left$10 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x196).Lwvlet_lang_model_expr_TupleInRelation__f_tuple, sc);
+      var right$7 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().codeBlock__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, $n(x196).Lwvlet_lang_model_expr_TupleInRelation__f_in, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$()));
       var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([left$10, "in", right$7])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_TupleNotInRelation)) {
-      var x194 = $as_Lwvlet_lang_model_expr_TupleNotInRelation(e);
-      var left$11 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x194).Lwvlet_lang_model_expr_TupleNotInRelation__f_tuple, sc);
-      var right$8 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().codeBlock__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, $n(x194).Lwvlet_lang_model_expr_TupleNotInRelation__f_in, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$()));
+      var x195 = $as_Lwvlet_lang_model_expr_TupleNotInRelation(e);
+      var left$11 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x195).Lwvlet_lang_model_expr_TupleNotInRelation__f_tuple, sc);
+      var right$8 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().codeBlock__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($p_Lwvlet_lang_compiler_codegen_WvletGenerator__relation__Lwvlet_lang_model_plan_Relation__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this, $n(x195).Lwvlet_lang_model_expr_TupleNotInRelation__f_in, $m_Lwvlet_lang_compiler_codegen_SyntaxContext$InStatement$()));
       var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([left$11, "not in", right$8])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Exists)) {
-      var x193 = $as_Lwvlet_lang_model_expr_Exists(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["exists", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x193).Lwvlet_lang_model_expr_Exists__f_child, sc)])));
+      var x194 = $as_Lwvlet_lang_model_expr_Exists(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["exists", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x194).Lwvlet_lang_model_expr_Exists__f_child, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_ArrayConstructor)) {
-      var x192 = $as_Lwvlet_lang_model_expr_ArrayConstructor(e);
+      var x193 = $as_Lwvlet_lang_model_expr_ArrayConstructor(e);
       var $x_54 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_53 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_52 = $m_sr_ScalaRunTime$();
-      var this$113 = $n($n(x192).Lwvlet_lang_model_expr_ArrayConstructor__f_values);
+      var this$113 = $n($n(x193).Lwvlet_lang_model_expr_ArrayConstructor__f_values);
       var f$13 = ((x$20$1) => {
         var x$21 = $as_Lwvlet_lang_model_expr_Expression(x$20$1);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$21, sc);
@@ -120765,11 +120773,11 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_RowConstructor)) {
-      var x191 = $as_Lwvlet_lang_model_expr_RowConstructor(e);
+      var x192 = $as_Lwvlet_lang_model_expr_RowConstructor(e);
       var $x_58 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_57 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_56 = $m_sr_ScalaRunTime$();
-      var this$114 = $n($n(x191).Lwvlet_lang_model_expr_RowConstructor__f_values);
+      var this$114 = $n($n(x192).Lwvlet_lang_model_expr_RowConstructor__f_values);
       var f$14 = ((x$21$1) => {
         var x$22 = $as_Lwvlet_lang_model_expr_Expression(x$21$1);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(x$22, sc);
@@ -120794,17 +120802,17 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_ArrayAccess)) {
-      var x190 = $as_Lwvlet_lang_model_expr_ArrayAccess(e);
-      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x190).Lwvlet_lang_model_expr_ArrayAccess__f_arrayExpr, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("["))), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x190).Lwvlet_lang_model_expr_ArrayAccess__f_index, sc))), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("]"));
+      var x191 = $as_Lwvlet_lang_model_expr_ArrayAccess(e);
+      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x191).Lwvlet_lang_model_expr_ArrayAccess__f_arrayExpr, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("["))), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x191).Lwvlet_lang_model_expr_ArrayAccess__f_index, sc))), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text("]"));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_CaseExpr)) {
-      var x189 = $as_Lwvlet_lang_model_expr_CaseExpr(e);
+      var x190 = $as_Lwvlet_lang_model_expr_CaseExpr(e);
       var $x_66 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_65 = $m_sr_ScalaRunTime$();
       var $x_64 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_63 = $m_sr_ScalaRunTime$();
-      var this$117 = $n($n(x189).Lwvlet_lang_model_expr_CaseExpr__f_target);
+      var this$117 = $n($n(x190).Lwvlet_lang_model_expr_CaseExpr__f_target);
       if (this$117.isEmpty__Z()) {
         var $x_62 = $m_s_None$();
       } else {
@@ -120813,13 +120821,13 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var $x_62 = new $c_s_Some(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e$2, sc));
       }
       var $x_61 = $x_64.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_63.genericWrapArray__O__sci_ArraySeq(new $ac_O(["case", $x_62])));
-      var this$120 = $n($n(x189).Lwvlet_lang_model_expr_CaseExpr__f_whenClauses);
+      var this$120 = $n($n(x190).Lwvlet_lang_model_expr_CaseExpr__f_whenClauses);
       var f$15 = ((w$6) => {
         var w$1 = $as_Lwvlet_lang_model_expr_WhenClause(w$6);
         var this$118 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$NewLine$();
         var d2$5 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["when", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(w$1).Lwvlet_lang_model_expr_WhenClause__f_condition, sc), "then", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(w$1).Lwvlet_lang_model_expr_WhenClause__f_result, sc)])));
-        var d$proxy41 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$118, d2$5);
-        return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy41);
+        var d$proxy43 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$118, d2$5);
+        return new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy43);
       });
       if ((this$120 === $m_sci_Nil$())) {
         var $x_60 = $m_sci_Nil$();
@@ -120837,7 +120845,7 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         }
         var $x_60 = h$14;
       }
-      var this$121 = $n($n(x189).Lwvlet_lang_model_expr_CaseExpr__f_elseClause);
+      var this$121 = $n($n(x190).Lwvlet_lang_model_expr_CaseExpr__f_elseClause);
       if (this$121.isEmpty__Z()) {
         var $x_59 = $m_s_None$();
       } else {
@@ -120845,18 +120853,18 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var e$3 = $as_Lwvlet_lang_model_expr_Expression(x0$37);
         var this$122 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$NewLine$();
         var d2$6 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["else", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e$3, sc)])));
-        var d$proxy42 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$122, d2$6);
-        var $x_59 = new $c_s_Some(new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy42));
+        var d$proxy44 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$122, d2$6);
+        var $x_59 = new $c_s_Some(new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Nest(d$proxy44));
       }
       var $x_1 = $x_66.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_65.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_61, $x_60, $x_59])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_LambdaExpr)) {
-      var x188 = $as_Lwvlet_lang_model_expr_LambdaExpr(e);
+      var x189 = $as_Lwvlet_lang_model_expr_LambdaExpr(e);
       var $x_70 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_69 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_68 = $m_sr_ScalaRunTime$();
-      var this$124 = $n($n(x188).Lwvlet_lang_model_expr_LambdaExpr__f_args);
+      var this$124 = $n($n(x189).Lwvlet_lang_model_expr_LambdaExpr__f_args);
       var f$16 = ((_$4) => {
         var _$4$1 = $as_Lwvlet_lang_model_expr_Identifier(_$4);
         return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(_$4$1, sc);
@@ -120878,12 +120886,12 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var $x_67 = h$15;
       }
       var args$3 = $x_70.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_69.cl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_68.genericWrapArray__O__sci_ArraySeq(new $ac_O([$x_67]))));
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([args$3, "->", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x188).Lwvlet_lang_model_expr_LambdaExpr__f_body, sc)])));
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([args$3, "->", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x189).Lwvlet_lang_model_expr_LambdaExpr__f_body, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_StructValue)) {
-      var x187 = $as_Lwvlet_lang_model_expr_StructValue(e);
-      var this$127 = $n($n(x187).Lwvlet_lang_model_expr_StructValue__f_fields);
+      var x188 = $as_Lwvlet_lang_model_expr_StructValue(e);
+      var this$127 = $n($n(x188).Lwvlet_lang_model_expr_StructValue__f_fields);
       var f$18 = ((f$4$1) => {
         var f$17 = $as_Lwvlet_lang_model_expr_StructField(f$4$1);
         var $x_72 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
@@ -120912,8 +120920,8 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_MapValue)) {
-      var x186 = $as_Lwvlet_lang_model_expr_MapValue(e);
-      var this$128 = $n($n(x186).Lwvlet_lang_model_expr_MapValue__f_entries);
+      var x187 = $as_Lwvlet_lang_model_expr_MapValue(e);
+      var this$128 = $n($n(x187).Lwvlet_lang_model_expr_MapValue__f_entries);
       var f$19 = ((e$6) => {
         var e$4 = $as_Lwvlet_lang_model_expr_MapEntry(e$6);
         return $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([$f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$mapKeyDoc__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(e$4).Lwvlet_lang_model_expr_MapEntry__f_key, sc)), ":"), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(e$4).Lwvlet_lang_model_expr_MapEntry__f_value, sc)])));
@@ -120938,39 +120946,39 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Between)) {
-      var x185 = $as_Lwvlet_lang_model_expr_Between(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x185).Lwvlet_lang_model_expr_Between__f_e, sc), "between", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x185).Lwvlet_lang_model_expr_Between__f_a, sc), "and", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x185).Lwvlet_lang_model_expr_Between__f_b, sc)])));
+      var x186 = $as_Lwvlet_lang_model_expr_Between(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x186).Lwvlet_lang_model_expr_Between__f_e, sc), "between", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x186).Lwvlet_lang_model_expr_Between__f_a, sc), "and", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x186).Lwvlet_lang_model_expr_Between__f_b, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_NotBetween)) {
-      var x184 = $as_Lwvlet_lang_model_expr_NotBetween(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x184).Lwvlet_lang_model_expr_NotBetween__f_e, sc), "not between", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x184).Lwvlet_lang_model_expr_NotBetween__f_a, sc), "and", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x184).Lwvlet_lang_model_expr_NotBetween__f_b, sc)])));
+      var x185 = $as_Lwvlet_lang_model_expr_NotBetween(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x185).Lwvlet_lang_model_expr_NotBetween__f_e, sc), "not between", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x185).Lwvlet_lang_model_expr_NotBetween__f_a, sc), "and", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x185).Lwvlet_lang_model_expr_NotBetween__f_b, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Cast)) {
-      var x183 = $as_Lwvlet_lang_model_expr_Cast(e);
-      var this$129 = $n(x183);
+      var x184 = $as_Lwvlet_lang_model_expr_Cast(e);
+      var this$129 = $n(x184);
       var $x_73 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this$129.Lwvlet_lang_model_expr_Cast__f_expr, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(".")));
-      var s$proxy22 = ("to_" + $n($n(x183).Lwvlet_lang_model_expr_Cast__f_castType).typeName__Lwvlet_lang_compiler_TypeName());
+      var s$proxy22 = ("to_" + $n($n(x184).Lwvlet_lang_model_expr_Cast__f_castType).typeName__Lwvlet_lang_compiler_TypeName());
       var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_73, new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy22));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_AtTimeZone)) {
-      var x182 = $as_Lwvlet_lang_model_expr_AtTimeZone(e);
-      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x182).Lwvlet_lang_model_expr_AtTimeZone__f_expr, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(".atTimeZone"))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x182).Lwvlet_lang_model_expr_AtTimeZone__f_timezone, sc)));
+      var x183 = $as_Lwvlet_lang_model_expr_AtTimeZone(e);
+      var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x183).Lwvlet_lang_model_expr_AtTimeZone__f_expr, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(".atTimeZone"))), $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x183).Lwvlet_lang_model_expr_AtTimeZone__f_timezone, sc)));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_NativeExpression)) {
-      var x181 = $as_Lwvlet_lang_model_expr_NativeExpression(e);
-      var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_compiler_transform_ExpressionEvaluator$().eval__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_Context__Lwvlet_lang_model_expr_Expression(x181, this.Lwvlet_lang_compiler_codegen_WvletGenerator__f_ctx), sc);
+      var x182 = $as_Lwvlet_lang_model_expr_NativeExpression(e);
+      var $x_1 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_Lwvlet_lang_compiler_transform_ExpressionEvaluator$().eval__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_Context__Lwvlet_lang_model_expr_Expression(x182, this.Lwvlet_lang_compiler_codegen_WvletGenerator__f_ctx), sc);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_plan_PivotKey)) {
-      var x180 = $as_Lwvlet_lang_model_plan_PivotKey(e);
+      var x181 = $as_Lwvlet_lang_model_plan_PivotKey(e);
       var $x_83 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_82 = $m_sr_ScalaRunTime$();
-      var $x_81 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x180).Lwvlet_lang_model_plan_PivotKey__f_name, sc);
-      if ($n($n(x180).Lwvlet_lang_model_plan_PivotKey__f_values).isEmpty__Z()) {
+      var $x_81 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x181).Lwvlet_lang_model_plan_PivotKey__f_name, sc);
+      if ($n($n(x181).Lwvlet_lang_model_plan_PivotKey__f_values).isEmpty__Z()) {
         var $x_74 = $m_s_None$();
       } else {
         var $x_80 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
@@ -120978,7 +120986,7 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var $x_78 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_77 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
         var $x_76 = $m_sr_ScalaRunTime$();
-        var this$133 = $n($n(x180).Lwvlet_lang_model_plan_PivotKey__f_values);
+        var this$133 = $n($n(x181).Lwvlet_lang_model_plan_PivotKey__f_values);
         var f$20 = ((e$7) => {
           var e$5 = $as_Lwvlet_lang_model_expr_Expression(e$7);
           return this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(e$5, sc);
@@ -121006,26 +121014,26 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_ShouldExpr)) {
-      var x179 = $as_Lwvlet_lang_model_expr_ShouldExpr(e);
-      var left$12 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x179).Lwvlet_lang_model_expr_ShouldExpr__f_left, sc);
-      var right$9 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x179).Lwvlet_lang_model_expr_ShouldExpr__f_right, sc);
-      var op = $n($n(x179).Lwvlet_lang_model_expr_ShouldExpr__f_testType).Lwvlet_lang_model_expr_TestType__f_expr;
+      var x180 = $as_Lwvlet_lang_model_expr_ShouldExpr(e);
+      var left$12 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x180).Lwvlet_lang_model_expr_ShouldExpr__f_left, sc);
+      var right$9 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x180).Lwvlet_lang_model_expr_ShouldExpr__f_right, sc);
+      var op = $n($n(x180).Lwvlet_lang_model_expr_ShouldExpr__f_testType).Lwvlet_lang_model_expr_TestType__f_expr;
       var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([left$12, op, right$9])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_plan_SaveOption)) {
-      var x178 = $as_Lwvlet_lang_model_plan_SaveOption(e);
-      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([$f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x178).Lwvlet_lang_model_plan_SaveOption__f_key, sc)), ":"), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x178).Lwvlet_lang_model_plan_SaveOption__f_value, sc)])));
+      var x179 = $as_Lwvlet_lang_model_plan_SaveOption(e);
+      var $x_1 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([$f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__T__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x179).Lwvlet_lang_model_plan_SaveOption__f_key, sc)), ":"), this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x179).Lwvlet_lang_model_plan_SaveOption__f_value, sc)])));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_plan_DefArg)) {
-      var x177 = $as_Lwvlet_lang_model_plan_DefArg(e);
+      var x178 = $as_Lwvlet_lang_model_plan_DefArg(e);
       var $x_88 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_87 = $m_sr_ScalaRunTime$();
-      var $x_86 = $n($n(x177).Lwvlet_lang_model_plan_DefArg__f_name).Lwvlet_lang_compiler_TermName__f_name;
-      var this$135 = $n($n($n(x177).Lwvlet_lang_model_plan_DefArg__f_dataType).typeName__Lwvlet_lang_compiler_TypeName());
+      var $x_86 = $n($n(x178).Lwvlet_lang_model_plan_DefArg__f_name).Lwvlet_lang_compiler_TermName__f_name;
+      var this$135 = $n($n($n(x178).Lwvlet_lang_model_plan_DefArg__f_dataType).typeName__Lwvlet_lang_compiler_TypeName());
       var $x_85 = this$135.Lwvlet_lang_compiler_TypeName__f_name;
-      var this$136 = $n($n(x177).Lwvlet_lang_model_plan_DefArg__f_defaultValue);
+      var this$136 = $n($n(x178).Lwvlet_lang_model_plan_DefArg__f_defaultValue);
       if (this$136.isEmpty__Z()) {
         var $x_84 = $m_s_None$();
       } else {
@@ -121037,12 +121045,12 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_plan_FieldDef)) {
-      var x176 = $as_Lwvlet_lang_model_plan_FieldDef(e);
+      var x177 = $as_Lwvlet_lang_model_plan_FieldDef(e);
       var $x_93 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
       var $x_92 = $m_sr_ScalaRunTime$();
-      var $x_91 = $n($n(x176).Lwvlet_lang_model_plan_FieldDef__f_name).Lwvlet_lang_compiler_TermName__f_name;
-      var $x_90 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x176).Lwvlet_lang_model_plan_FieldDef__f_fieldType, sc);
-      var this$137 = $n($n(x176).Lwvlet_lang_model_plan_FieldDef__f_body);
+      var $x_91 = $n($n(x177).Lwvlet_lang_model_plan_FieldDef__f_name).Lwvlet_lang_compiler_TermName__f_name;
+      var $x_90 = this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x177).Lwvlet_lang_model_plan_FieldDef__f_fieldType, sc);
+      var this$137 = $n($n(x177).Lwvlet_lang_model_plan_FieldDef__f_body);
       if (this$137.isEmpty__Z()) {
         var $x_89 = $m_s_None$();
       } else {
@@ -121050,23 +121058,23 @@ $c_Lwvlet_lang_compiler_codegen_WvletGenerator.prototype.wvlet$lang$compiler$cod
         var b = $as_Lwvlet_lang_model_expr_Expression(x0$47);
         var $x_89 = new $c_s_Some($m_Lwvlet_lang_compiler_codegen_CodeFormatter$().wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O(["=", this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(b, sc)]))));
       }
-      var d$proxy43 = $x_93.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_92.genericWrapArray__O__sci_ArraySeq(new $ac_O([($x_91 + ":"), $x_90, $x_89])));
-      var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy43);
+      var d$proxy45 = $x_93.wl__sci_Seq__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_92.genericWrapArray__O__sci_ArraySeq(new $ac_O([($x_91 + ":"), $x_90, $x_89])));
+      var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Group(d$proxy45);
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_Extract)) {
-      var x175 = $as_Lwvlet_lang_model_expr_Extract(e);
-      var $x_95 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x175).Lwvlet_lang_model_expr_Extract__f_expr, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(".extract")));
+      var x176 = $as_Lwvlet_lang_model_expr_Extract(e);
+      var $x_95 = $n($f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(this.wvlet$lang$compiler$codegen$WvletGenerator$$expr__Lwvlet_lang_model_expr_Expression__Lwvlet_lang_compiler_codegen_SyntaxContext__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($n(x176).Lwvlet_lang_model_expr_Extract__f_expr, sc)), new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(".extract")));
       var $x_94 = $m_Lwvlet_lang_compiler_codegen_CodeFormatter$();
-      var this$140 = $n($n(x175).Lwvlet_lang_model_expr_Extract__f_interval);
+      var this$140 = $n($n(x176).Lwvlet_lang_model_expr_Extract__f_interval);
       var this$141 = $n(this$140.Lwvlet_lang_model_expr_IntervalField__f_name);
       var s$proxy23 = (("'" + $as_T(this$141.toLowerCase())) + "'");
       var $x_1 = $f_Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__$plus__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc($x_95, $x_94.paren__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc__Lwvlet_lang_compiler_codegen_CodeFormatter$Doc(new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy23)));
       break matchResult38;
     }
     if ((e instanceof $c_Lwvlet_lang_model_expr_NamedParameter)) {
-      var x174 = $as_Lwvlet_lang_model_expr_NamedParameter(e);
-      var s$proxy24 = ("$" + $n(x174).Lwvlet_lang_model_expr_NamedParameter__f_name);
+      var x175 = $as_Lwvlet_lang_model_expr_NamedParameter(e);
+      var s$proxy24 = ("$" + $n(x175).Lwvlet_lang_model_expr_NamedParameter__f_name);
       var $x_1 = new $c_Lwvlet_lang_compiler_codegen_CodeFormatter$Text(s$proxy24);
       break matchResult38;
     }
@@ -132085,12 +132093,12 @@ function $c_Lwvlet_lang_BuildInfo$() {
   this.Lwvlet_lang_BuildInfo$__f_toString = null;
   $n_Lwvlet_lang_BuildInfo$ = this;
   this.Lwvlet_lang_BuildInfo$__f_name = "wvlet-api";
-  this.Lwvlet_lang_BuildInfo$__f_version = "0.0.0+1565-f1b66a19+20260612-1407";
+  this.Lwvlet_lang_BuildInfo$__f_version = "0.0.0+1565-f1b66a19+20260807-1159";
   this.Lwvlet_lang_BuildInfo$__f_scalaVersion = "3.7.3";
   this.Lwvlet_lang_BuildInfo$__f_sbtVersion = "1.12.0";
-  this.Lwvlet_lang_BuildInfo$__f_builtAtString = "2026-06-12 14:07:42.884+0900";
-  this.Lwvlet_lang_BuildInfo$__f_builtAtMillis_$lo = (-1170564956);
-  this.Lwvlet_lang_BuildInfo$__f_builtAtMillis_$hi = 414;
+  this.Lwvlet_lang_BuildInfo$__f_builtAtString = "2026-08-07 12:00:01.900+0900";
+  this.Lwvlet_lang_BuildInfo$__f_builtAtMillis_$lo = (-634793236);
+  this.Lwvlet_lang_BuildInfo$__f_builtAtMillis_$hi = 415;
   this.Lwvlet_lang_BuildInfo$__f_toString = $m_sc_StringOps$().format$extension__T__sci_Seq__T("name: %s, version: %s, scalaVersion: %s, sbtVersion: %s, builtAtString: %s, builtAtMillis: %s", $m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([this.Lwvlet_lang_BuildInfo$__f_name, this.Lwvlet_lang_BuildInfo$__f_version, this.Lwvlet_lang_BuildInfo$__f_scalaVersion, this.Lwvlet_lang_BuildInfo$__f_sbtVersion, this.Lwvlet_lang_BuildInfo$__f_builtAtString, $bL(this.Lwvlet_lang_BuildInfo$__f_builtAtMillis_$lo, this.Lwvlet_lang_BuildInfo$__f_builtAtMillis_$hi)])));
 }
 $c_Lwvlet_lang_BuildInfo$.prototype = new $h_O();
@@ -173589,9 +173597,6 @@ $c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.resolved__Z = (function() {
 $c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.dataType__Lwvlet_lang_model_DataType = (function() {
   return $m_Lwvlet_lang_model_DataType$UnknownType$();
 });
-$c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.unquotedValue__T = (function() {
-  return this.stringValue__T();
-});
 $c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.hashCode__I = (function() {
   return $m_s_util_hashing_MurmurHash3$().productHash__s_Product__I__Z__I(this, 1408870403, true);
 });
@@ -173682,6 +173687,25 @@ $c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.span__J = (function() {
 });
 $c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.children__sci_Seq = (function() {
   return $m_sci_Nil$();
+});
+$c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.unquotedValue__T = (function() {
+  if ($n(this.Lwvlet_lang_model_expr_IntervalLiteral__f_end).isEmpty__Z()) {
+    var x = this.Lwvlet_lang_model_expr_IntervalLiteral__f_sign;
+    var x$2 = $s_Lwvlet_lang_model_expr_Sign$__NoSign__Lwvlet_lang_model_expr_Sign();
+    if ((x === null)) {
+      var $x_1 = (x$2 === null);
+    } else {
+      var this$1 = $n(x);
+      var $x_1 = (this$1 === x$2);
+    }
+    if ($x_1) {
+      return ((this.Lwvlet_lang_model_expr_IntervalLiteral__f_value + " ") + this.Lwvlet_lang_model_expr_IntervalLiteral__f_startField);
+    } else {
+      return (((($n(this.Lwvlet_lang_model_expr_IntervalLiteral__f_sign).Lwvlet_lang_model_expr_Sign__f_symbol + " ") + this.Lwvlet_lang_model_expr_IntervalLiteral__f_value) + " ") + this.Lwvlet_lang_model_expr_IntervalLiteral__f_startField);
+    }
+  } else {
+    return (((((($n(this.Lwvlet_lang_model_expr_IntervalLiteral__f_sign).Lwvlet_lang_model_expr_Sign__f_symbol + " between ") + this.Lwvlet_lang_model_expr_IntervalLiteral__f_value) + " ") + this.Lwvlet_lang_model_expr_IntervalLiteral__f_startField) + " and ") + $n(this.Lwvlet_lang_model_expr_IntervalLiteral__f_end).get__O());
+  }
 });
 $c_Lwvlet_lang_model_expr_IntervalLiteral.prototype.stringValue__T = (function() {
   if ($n(this.Lwvlet_lang_model_expr_IntervalLiteral__f_end).isEmpty__Z()) {
